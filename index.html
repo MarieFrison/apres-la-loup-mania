@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Après la Loup-mania</title>
+<meta name="claude:search" content="Scénario pédagogique animé pour une classe de première année de CAP Équipier polyvalent du commerce, organisé en pôles tournants : réserve et inventaire des invendus, vitrine et signalétique, accueil et réclamations clients. Les élèves gagnent des badges en remplissant une grille d'analyse de publicité, un tableau de démarque, une affichette avec prix au kilo et des jeux de rôle chronométrés, dans un décor de forêt d'hiver avec neige qui tombe. Mise en situation, PFMP simulée, escape game léger.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f6f3ec,#0c1f1c);--paper:light-dark(#fffdf8,#132b27);--ink:light-dark(#20332d,#eef4f1);--mute:light-dark(#5f6f68,#a9bcb6);--pine:#1d4a40;--deep:#0f2b26;--gold:#e6a92e;--coral:#d4503f;--slate:#4f7488;--line:light-dark(#e2ddd1,#2a4741);--soft:light-dark(#edf3ee,#1a3631);--ok:light-dark(#1f7a4d,#5fd39a);--bad:light-dark(#b3261e,#ff8a80)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 'Comic Sans MS','Comic Neue',cursive;overflow-x:clip}
+h1,h2,h3{line-height:1.08;margin:0 0 .45em;font-weight:700}
+h2{font-size:clamp(28px,4vw,42px);color:light-dark(var(--pine),#f3d58a)}h3{font-size:21px;margin-top:1.3em}
+p{max-width:70ch}a{color:inherit}
+.band{padding-block:clamp(28px,4vw,60px);padding-inline:max(5vw,16px)}.wrap{max-width:1180px;margin:0 auto}.scroll{overflow-x:auto}
+button,select,input,textarea{font:inherit;font-size:16px;color:var(--ink)}
+button{min-height:44px;padding:9px 18px;border-radius:14px;border:0;background:var(--pine);color:#fff;font-weight:700;cursor:pointer;box-shadow:0 4px 0 #0b2a24;transition:transform .12s,box-shadow .12s}
+button:active{transform:translateY(3px);box-shadow:0 1px 0 #0b2a24}button.ghost{background:var(--paper);color:var(--ink);box-shadow:0 4px 0 var(--line);border:1.5px solid var(--line)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+input,select,textarea{min-height:44px;padding:9px 11px;border:2px solid var(--line);border-radius:12px;background:var(--paper);width:100%;transition:border-color .2s,box-shadow .2s}
+input:focus,select:focus,textarea:focus{border-color:var(--gold);box-shadow:0 0 0 4px #e6a92e33;outline:none}
+textarea{min-height:88px;resize:vertical}label{font-weight:700;display:block;margin:.9em 0 .3em}
+table{border-collapse:collapse;width:100%;background:var(--paper);border-radius:14px;overflow:hidden}th,td{border-bottom:1px solid var(--line);padding:10px;text-align:left;vertical-align:top}th{font-size:14px;color:var(--mute);background:var(--soft)}
+.dot{display:inline-block;width:.8em;height:.8em;border-radius:50%;vertical-align:-.05em;margin-right:.3em}.d1{background:#2fa84f}.d2{background:#f2c230}.d3{background:#f08a24}.d4{background:#2f7fd6}.d5{background:#d6322f}
+.tag{display:inline-block;padding:3px 11px;border-radius:99px;font-size:14px;font-weight:700;background:var(--soft);margin:2px 4px 2px 0}
+button{position:relative;overflow:hidden}button::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,#ffffff55 50%,transparent 70%);transform:translateX(-120%)}button:hover::after{transform:translateX(120%);transition:transform .6s}
+h2{position:relative;padding-bottom:10px}h2::after{content:"";position:absolute;left:0;bottom:0;height:5px;width:0;border-radius:9px;background:var(--gold);animation:line .7s .2s cubic-bezier(.2,.8,.2,1) forwards}@keyframes line{to{width:90px}}
+.view.on{animation:viewin .45s cubic-bezier(.2,.8,.2,1)}@keyframes viewin{from{opacity:0;transform:translateX(18px)}to{opacity:1;transform:none}}
+.rise{opacity:0;transform:translateY(14px);animation:rise .5s cubic-bezier(.2,.8,.2,1) forwards}@keyframes rise{to{opacity:1;transform:none}}
+html.calm *,html.calm *::before,html.calm *::after{animation:none!important;transition:none!important}html.calm .rise,html.calm .ch{opacity:1;transform:none}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 10px;padding-inline-start:8.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute);font-size:13px}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<style>
+#hero{background:linear-gradient(180deg,#0c2622 0%,#164139 60%,#1d4a40 100%);color:#fff;position:relative;overflow:hidden;isolation:isolate}
+#hero .wrap{position:relative;z-index:2}
+#hsnow{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}
+.aur{position:absolute;z-index:0;border-radius:50%;filter:blur(50px);opacity:.45;pointer-events:none}
+.aur.a1{width:60%;height:50%;left:-10%;top:-15%;background:#2fbf8f;animation:aur 12s ease-in-out infinite alternate}
+.aur.a2{width:50%;height:45%;right:-10%;top:5%;background:#e6a92e;opacity:.28;animation:aur 15s ease-in-out infinite alternate-reverse}
+.aur.a3{width:45%;height:40%;left:30%;bottom:-20%;background:#d4503f;opacity:.22;animation:aur 18s ease-in-out infinite alternate}
+@keyframes aur{from{transform:translate(0,0) scale(1)}to{transform:translate(12%,10%) scale(1.25)}}
+.flo{position:absolute;z-index:1;pointer-events:none;animation:flo 9s ease-in-out infinite}
+@keyframes flo{0%,100%{transform:translate(0,0) rotate(-8deg)}50%{transform:translate(14px,-22px) rotate(10deg)}}
+#hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(18px,4vw,52px);align-items:center}
+#hero .eye{display:inline-block;background:#f3d58a;color:#173f38;font-weight:700;font-size:14px;padding:6px 14px;border-radius:99px;transform:rotate(-2deg)}
+#hero h1{font-size:clamp(44px,7vw,80px);margin:18px 0 12px;color:#fff;text-shadow:0 4px 0 #0a221e}
+#hero h1 .lm{color:#f3d58a;display:inline-block;animation:wob 3.5s ease-in-out infinite}
+@keyframes wob{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(2deg) translateY(-3px)}}
+#hero p{color:#dcebe6;font-size:clamp(16px,1.4vw,19px)}
+#hero .clock{font-size:20px;color:#f3d58a;font-weight:700}
+#hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+#hero .cta a{display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:12px 22px;border-radius:99px;font-weight:700;text-decoration:none}
+#hero .go{background:var(--gold);color:#1d2a10;box-shadow:0 5px 0 #a8751a}
+#hero .film{background:var(--coral);color:#fff;box-shadow:0 5px 0 #8f2f24}
+#hero .go:hover,#hero .film:hover{transform:translateY(-2px)}
+#hero .cta a{transition:transform .15s}
+#scene{width:100%;height:auto;display:block;border-radius:26px;border:3px solid #ffffff2e;box-shadow:0 24px 60px #04140f66}
+.flake{animation:fall linear infinite}@keyframes fall{from{transform:translateY(-30px)}to{transform:translateY(400px)}}
+.bob{animation:bob 3s ease-in-out infinite;transform-origin:292px 210px;transform-box:view-box}@keyframes bob{50%{transform:translateY(-8px)}}
+.swing{animation:swing 2.6s ease-in-out infinite;transform-origin:444px 262px;transform-box:view-box}@keyframes swing{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(5deg)}}
+.twk{animation:twk 2s ease-in-out infinite}@keyframes twk{50%{opacity:.25}}
+.glow{animation:glow 2.4s ease-in-out infinite}@keyframes glow{50%{opacity:.55}}
+#badgebar{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.bdg{display:inline-flex;align-items:center;gap:7px;padding:6px 12px;border-radius:99px;font-size:14px;background:#ffffff14;border:1.5px dashed #ffffff40;color:#cfe0da}
+.bdg.won{background:#f3d58a;color:#173f38;border:1.5px solid #f3d58a;animation:pop .5s}
+.bdg svg{width:18px;height:18px}
+@keyframes pop{0%{transform:scale(.6)}60%{transform:scale(1.15)}100%{transform:scale(1)}}
+.ch{display:inline-block;opacity:0;transform:translateY(-40px) rotate(-10deg);animation:drop .6s cubic-bezier(.3,1.6,.5,1) forwards}@keyframes drop{to{opacity:1;transform:none}}
+.bulb{animation:bulb 1.2s ease-in-out infinite}@keyframes bulb{50%{opacity:.2}}
+.open{animation:open 1.6s steps(1) infinite}@keyframes open{50%{opacity:.35}}
+.sway{animation:sway 5s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%}@keyframes sway{50%{transform:rotate(1.6deg)}}
+.cart{animation:roll 16s linear infinite}@keyframes roll{from{transform:translateX(-120px)}to{transform:translateX(640px)}}
+.wheel{animation:spin .8s linear infinite;transform-box:fill-box;transform-origin:center}@keyframes spin{to{transform:rotate(360deg)}}
+.shoot{stroke-dasharray:60 400;stroke-dashoffset:60;animation:shoot 7s ease-in 2s infinite}@keyframes shoot{0%{stroke-dashoffset:60;opacity:1}12%{stroke-dashoffset:-340;opacity:1}13%,100%{opacity:0}}
+.par{transition:transform .4s ease-out}
+.bdg.won{position:relative;overflow:hidden}.bdg.won::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 35%,#ffffffaa 50%,transparent 65%);animation:sheen 3s 1s infinite}@keyframes sheen{0%{transform:translateX(-120%)}40%,100%{transform:translateX(120%)}}
+.cloud{animation:drift 26s linear infinite}@keyframes drift{from{transform:translateX(-160px)}to{transform:translateX(620px)}}
+.steam{stroke-dasharray:6 8;animation:steam 2.2s linear infinite;opacity:.7}@keyframes steam{to{stroke-dashoffset:-28;opacity:0}}
+.spark{animation:spark 1.8s ease-in-out infinite;transform-box:fill-box;transform-origin:center}@keyframes spark{0%,100%{transform:scale(0);opacity:0}50%{transform:scale(1) rotate(45deg);opacity:1}}
+.doorL{animation:doorL 8s ease-in-out infinite}.doorR{animation:doorR 8s ease-in-out infinite}@keyframes doorL{0%,20%,70%,100%{transform:translateX(0)}30%,60%{transform:translateX(-16px)}}@keyframes doorR{0%,20%,70%,100%{transform:translateX(0)}30%,60%{transform:translateX(16px)}}
+.walker{animation:walk 8s ease-in-out infinite}@keyframes walk{0%{transform:translate(-150px,0);opacity:1}40%{transform:translate(0,0);opacity:1}50%{transform:translate(0,-6px) scale(.85);opacity:0}100%{transform:translate(0,-6px);opacity:0}}
+.leg{animation:leg .5s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:50% 0}@keyframes leg{from{transform:rotate(-18deg)}to{transform:rotate(18deg)}}
+.stats{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 4px}.stats div{background:#ffffff12;border:1.5px solid #ffffff26;border-radius:16px;padding:8px 14px;animation:float 4s ease-in-out infinite}.stats div:nth-child(2){animation-delay:-1s}.stats div:nth-child(3){animation-delay:-2s}.stats div:nth-child(4){animation-delay:-3s}
+.stats b{display:block;font-size:30px;line-height:1;color:#f3d58a}.stats span{font-size:13px;color:#cfe0da}
+@keyframes float{50%{transform:translateY(-5px)}}
+#hero .go{animation:nudge 4s 3s ease-in-out infinite}@keyframes nudge{0%,88%,100%{transform:none}92%{transform:translateX(6px)}96%{transform:translateX(-3px)}}
+.caret::after{content:"|";animation:twk .8s steps(1) infinite;margin-left:1px}
+@media(max-width:780px){#hero .wrap{grid-template-columns:1fr}}
+</style>
+<style>
+#intro{position:fixed;inset:0;z-index:100;display:none;place-items:center;background:repeating-linear-gradient(180deg,#9aa6a8 0 26px,#7f8b8e 26px 30px,#b7c1c3 30px 34px);transition:transform 1.1s cubic-bezier(.7,0,.3,1)}
+#intro.on{display:grid}#intro.up{transform:translateY(-102%)}
+#intro .sign{background:#0f2b26;color:#fff;border-radius:24px;padding:28px 34px;text-align:center;box-shadow:0 20px 50px #0007;border:4px solid #f3d58a;max-width:90vw;animation:pop .6s}
+#intro .sign small{display:block;color:#f3d58a;font-size:16px}
+#intro .big{font-size:clamp(70px,16vw,140px);font-weight:700;line-height:1;color:#f3d58a;display:block;margin:8px 0}
+#intro .big.tick{animation:pop .5s}
+#intro .handle{position:absolute;bottom:22px;left:50%;width:120px;height:14px;margin-left:-60px;border-radius:7px;background:#4d585a}
+#intro button{margin-top:10px;background:#d4503f;box-shadow:0 4px 0 #8f2f24}
+</style>
+<div id="intro" aria-hidden="true"><div class="sign"><small>Lundi 4 janvier 2027 · Ton magasin ouvre dans…</small><span class="big" id="cd">3</span><strong style="font-size:20px">Prêt(e) pour ta mission ?</strong><br><button id="skip">Ouvrir le rideau</button></div><div class="handle"></div></div>
+<header id="hero" class="band">
+ <div class="aur a1"></div><div class="aur a2"></div><div class="aur a3"></div>
+ <canvas id="hsnow" aria-hidden="true"></canvas>
+ <svg class="flo" style="left:3%;top:62%;width:46px" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 2l5 12 13 1-10 8 3 13-11-7-11 7 3-13L2 15l13-1z" fill="#f3d58a"/></svg>
+ <svg class="flo" style="right:4%;top:6%;width:54px;animation-delay:-3s" viewBox="0 0 50 30" aria-hidden="true"><rect width="50" height="30" rx="5" fill="#fff"/><rect width="50" height="9" rx="4" fill="#d4503f"/><text x="25" y="24" font-size="11" font-weight="700" text-anchor="middle" fill="#20332d">-50%</text></svg>
+ <svg class="flo" style="left:44%;top:4%;width:40px;animation-delay:-5s" viewBox="0 0 40 40" aria-hidden="true"><path d="M4 30L20 6l16 24z" fill="#f8cd73"/><path d="M4 30h32v4H4z" fill="#d48d2c"/></svg>
+ <svg class="flo" style="left:47%;bottom:6%;width:44px;animation-delay:-1.5s" viewBox="0 0 40 40" aria-hidden="true"><path d="M8 14l4-10 5 7 3-9 3 9 5-7 4 10z" fill="#f2b33d"/></svg>
+ <svg class="flo" style="right:3%;bottom:10%;width:42px;animation-delay:-6s" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 2l5 12 13 1-10 8 3 13-11-7-11 7 3-13L2 15l13-1z" fill="#fff" opacity=".8"/></svg>
+ <div class="wrap">
+  <div>
+   <span class="eye">Scénario pédagogique · 1CAP EPC</span>
+   <h1>Après la <span class="lm">Loup-mania</span></h1>
+   <p class="clock">Lundi 4 janvier 2027 · <span id="hh">8 h 00</span></p>
+   <p id="intro-txt">Le conte de Noël est fini, le travail commence ! L'opération du loup est terminée : il faut compter les invendus, passer aux galettes des rois et accueillir les clients d'après les fêtes. Ton équipe se répartit en trois pôles. Gagne les cinq badges de la mission.</p>
+   <div class="stats"><div><b data-n="3">3</b><span>pôles</span></div><div><b data-n="7">7</b><span>articles à compter</span></div><div><b data-n="5">5</b><span>clients à accueillir</span></div><div><b data-n="5">5</b><span>badges à gagner</span></div></div>
+   <div class="cta">
+    <a class="go" href="#accueil-scenario">Entrer dans la mission <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    <a class="film" href="https://www.youtube.com/watch?v=Mm8IyhCiK8A" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M5 3l10 6-10 6z" fill="currentColor"/></svg>Voir le film « Le Mal-Aimé 2 »</a>
+   </div>
+   <div id="badgebar" aria-label="Mes badges"></div>
+  </div>
+  <svg id="scene" viewBox="0 0 520 380" role="img" aria-label="Nuit d'hiver : la neige tombe sur la forêt et sur la vitrine éclairée d'un magasin, où une galette des rois couronnée attend à côté de cartons d'invendus">
+   <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a201c"/><stop offset="1" stop-color="#1f5348"/></linearGradient>
+    <linearGradient id="gal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f8cd73"/><stop offset="1" stop-color="#d48d2c"/></linearGradient>
+    <radialGradient id="win" cx=".5" cy=".55" r=".65"><stop offset="0" stop-color="#ffe7a8"/><stop offset="1" stop-color="#f0a83c"/></radialGradient>
+    <radialGradient id="moon" cx=".4" cy=".4" r=".6"><stop offset="0" stop-color="#fffbe8"/><stop offset="1" stop-color="#f3d58a"/></radialGradient>
+   </defs>
+   <rect width="520" height="380" fill="url(#sky)"/>
+   <circle cx="430" cy="62" r="30" fill="url(#moon)"/><circle cx="430" cy="62" r="44" fill="#f3d58a" opacity=".12" class="glow"/>
+   <g class="cloud" fill="#e9f1ee" opacity=".22"><ellipse cx="0" cy="70" rx="46" ry="12"/><ellipse cx="22" cy="60" rx="26" ry="12"/></g>
+   <g class="cloud" fill="#e9f1ee" opacity=".16" style="animation-duration:38s;animation-delay:-18s"><ellipse cx="0" cy="40" rx="60" ry="10"/><ellipse cx="-20" cy="32" rx="28" ry="10"/></g>
+   <g fill="#fff"><circle class="twk" cx="60" cy="40" r="1.6"/><circle class="twk" cx="150" cy="24" r="1.2" style="animation-delay:.7s"/><circle class="twk" cx="250" cy="52" r="1.4" style="animation-delay:1.2s"/><circle class="twk" cx="340" cy="20" r="1.2" style="animation-delay:.3s"/><circle class="twk" cx="490" cy="120" r="1.3" style="animation-delay:1.6s"/></g>
+   <line class="shoot" x1="80" y1="30" x2="300" y2="110" stroke="#fffbe8" stroke-width="2.2" stroke-linecap="round"/>
+   <g class="par" data-d="6"><g class="sway"><path d="M-10 270 L40 120 L90 270Z" fill="#173f37"/><path d="M40 120 L28 156 L52 150Z" fill="#e9f1ee"/></g><g class="sway" style="animation-delay:-1.5s"><path d="M60 270 L120 90 L180 270Z" fill="#173f37"/><path d="M120 90 L104 136 L136 128Z" fill="#e9f1ee"/></g><g class="sway" style="animation-delay:-3s"><path d="M380 270 L440 110 L500 270Z" fill="#173f37"/><path d="M440 110 L426 150 L456 144Z" fill="#e9f1ee"/></g><g class="sway" style="animation-delay:-.8s"><path d="M450 270 L500 150 L550 270Z" fill="#173f37"/></g></g>
+   <g class="par" data-d="3"><g transform="translate(160 118)">
+    <rect width="210" height="150" rx="6" fill="#e9e3d6"/><rect y="-22" width="210" height="30" rx="6" fill="#d4503f"/>
+    <g fill="#fff"><rect x="0" y="-22" width="30" height="30" rx="4" opacity=".25"/><rect x="60" y="-22" width="30" height="30" opacity=".25"/><rect x="120" y="-22" width="30" height="30" opacity=".25"/><rect x="180" y="-22" width="30" height="30" rx="4" opacity=".25"/></g>
+    <text x="105" y="-2" font-size="15" font-weight="700" fill="#fff" text-anchor="middle" font-family="Comic Sans MS,Comic Neue,cursive">MON MAGASIN</text>
+    <rect x="16" y="22" width="178" height="108" rx="6" fill="url(#win)" class="glow"/>
+    <path d="M10 -24 Q60 -40 105 -26 T200 -24 L200 -18 Q150 -30 105 -20 T10 -18Z" fill="#f4f8f6"/>
+    <path d="M0 10 Q26 22 52 10 T105 10 T158 10 T210 10" stroke="#3b5a52" stroke-width="1.2" fill="none"/>
+    <g id="bulbs"></g>
+    <g transform="translate(0 0)"><rect x="-26" y="70" width="0" height="0"/></g>
+    <g class="open" transform="translate(150 30)"><rect width="38" height="16" rx="4" fill="#d4503f"/><text x="19" y="12" font-size="9" font-weight="700" fill="#fff" text-anchor="middle" font-family="Comic Sans MS,Comic Neue,cursive">OUVERT</text></g>
+   </g></g>
+   <rect x="0" y="268" width="520" height="112" fill="#eaf1ee"/><path d="M0 268 Q130 254 260 268 T520 266 L520 280 L0 280Z" fill="#fff"/>
+   <ellipse cx="265" cy="252" rx="88" ry="11" fill="#7a4b14" opacity=".35"/>
+   <g class="bob">
+    <ellipse cx="265" cy="232" rx="82" ry="24" fill="#b5722a"/><ellipse cx="265" cy="222" rx="82" ry="24" fill="url(#gal)"/>
+    <g stroke="#b97a2c" stroke-width="2.5" fill="none" opacity=".75"><path d="M200 220 Q232 208 262 220 T326 219"/><path d="M212 230 Q242 219 272 230 T322 228"/><path d="M222 210 Q248 202 272 210 T314 210"/></g>
+    <path d="M232 188 L242 158 L256 180 L265 150 L276 180 L290 158 L300 188Z" fill="#f2b33d"/><rect x="232" y="186" width="68" height="8" fill="#cf9322"/>
+    <circle cx="265" cy="150" r="5" fill="#d4503f"/>
+    <g stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round"><path class="steam" d="M222 214 q-6 -12 0 -24 q6 -12 0 -24"/><path class="steam" d="M308 214 q6 -12 0 -24 q-6 -12 0 -24" style="animation-delay:-1.1s"/></g>
+    <g fill="#fffbe8"><path class="spark" d="M248 140 l2 6 6 2 -6 2 -2 6 -2 -6 -6 -2 6 -2z"/><path class="spark" d="M286 136 l2 6 6 2 -6 2 -2 6 -2 -6 -6 -2 6 -2z" style="animation-delay:-.6s"/><path class="spark" d="M300 176 l1.5 4.5 4.5 1.5 -4.5 1.5 -1.5 4.5 -1.5 -4.5 -4.5 -1.5 4.5 -1.5z" style="animation-delay:-1.2s"/></g><circle cx="242" cy="158" r="4" fill="#fff"/><circle cx="290" cy="158" r="4" fill="#fff"/>
+   </g>
+   <g class="swing"><line x1="444" y1="262" x2="444" y2="284" stroke="#6b7c76" stroke-width="2"/><g transform="translate(404 284)"><rect width="80" height="50" rx="7" fill="#fff" stroke="#d6ddd9"/><rect width="80" height="14" rx="7" fill="#d4503f"/><text x="40" y="11" font-size="9" fill="#fff" text-anchor="middle" font-family="Comic Sans MS,Comic Neue,cursive">GALETTE</text><text x="40" y="33" font-size="16" font-weight="700" fill="#20332d" text-anchor="middle" font-family="Comic Sans MS,Comic Neue,cursive">7,90 €</text><text x="40" y="45" font-size="8.5" fill="#5f6f68" text-anchor="middle" font-family="Comic Sans MS,Comic Neue,cursive">15,80 €/kg</text></g></g>
+   <g transform="translate(28 226)"><rect width="84" height="52" rx="3" fill="#bf935d"/><rect width="84" height="10" fill="#a47a46"/><text x="42" y="36" font-size="11" fill="#3d2a14" text-anchor="middle" font-family="Comic Sans MS,Comic Neue,cursive">INVENDUS</text></g>
+   <g transform="translate(104 246)"><rect width="58" height="32" rx="3" fill="#d1ab76"/><text x="29" y="21" font-size="9" fill="#3d2a14" text-anchor="middle" font-family="Comic Sans MS,Comic Neue,cursive">À COMPTER</text></g>
+   <g transform="translate(372 200)"><rect width="44" height="68" rx="3" fill="#e9e3d6"/><rect x="4" y="6" width="36" height="62" fill="#ffe7a8" class="glow"/><g class="doorL"><rect x="4" y="6" width="18" height="62" fill="#9fc4cf" opacity=".85"/></g><g class="doorR"><rect x="22" y="6" width="18" height="62" fill="#9fc4cf" opacity=".85"/></g><rect x="0" y="-8" width="44" height="10" rx="3" fill="#d4503f"/></g>
+   <g class="walker" transform="translate(0 0)"><g transform="translate(386 222)"><circle cx="8" cy="0" r="6" fill="#f0c9a0"/><path d="M2 -3 q6 -8 12 0" fill="#5a3b25"/><rect x="2" y="6" width="12" height="20" rx="5" fill="#4f7488"/><rect x="14" y="14" width="8" height="9" rx="1.5" fill="#d4503f"/><rect class="leg" x="3" y="25" width="4" height="15" rx="2" fill="#20332d"/><rect class="leg" x="9" y="25" width="4" height="15" rx="2" fill="#20332d" style="animation-delay:-.5s"/></g></g>
+   <g class="cart" transform="translate(0 0)"><g transform="translate(0 300)"><path d="M0 0h10l8 28h40l8-20H16" stroke="#d4503f" stroke-width="4" fill="none" stroke-linejoin="round" stroke-linecap="round"/><rect x="20" y="10" width="42" height="14" rx="2" fill="#d4503f" opacity=".25"/><rect x="26" y="-2" width="14" height="14" rx="2" fill="#bf935d"/><ellipse cx="46" cy="4" rx="10" ry="4" fill="#f8cd73"/><g class="wheel"><circle cx="24" cy="36" r="5" fill="#20332d"/><rect x="23" y="31" width="2" height="10" fill="#fff"/></g><g class="wheel"><circle cx="54" cy="36" r="5" fill="#20332d"/><rect x="53" y="31" width="2" height="10" fill="#fff"/></g></g></g>
+   <g fill="#fff" id="snow"></g>
+   <text x="265" y="370" font-size="11" fill="#5f6f68" text-anchor="middle" font-family="Comic Sans MS,Comic Neue,cursive">Prix et poids fictifs</text>
+  </svg>
+ </div>
+</header>
+
+<style>
+nav{position:sticky;top:0;z-index:10;background:var(--paper);border-bottom:2px solid var(--line);box-shadow:0 4px 14px #0f2b2614}
+nav .scroll{display:flex;gap:6px;padding:9px max(5vw,16px);max-width:1180px;margin:0 auto}
+nav a{flex:none;padding:8px 14px;border-radius:14px;text-decoration:none;font-weight:700;min-height:46px;display:flex;align-items:center;gap:8px;font-size:15px;transition:background .2s}
+nav a:hover{background:var(--soft)}
+nav a[aria-current]{background:var(--pine);color:#fff}
+.ring{width:22px;height:22px;flex:none}.ring circle{fill:none;stroke-width:4}.ring .bgc{stroke:var(--line)}.ring .fg{stroke:var(--gold);stroke-linecap:round;transition:stroke-dashoffset .6s}
+.view{display:none}.view.on{display:block}
+</style>
+<nav aria-label="Étapes du scénario"><div class="scroll" id="tabs"></div></nav>
+<style>#animb{position:fixed;left:14px;bottom:14px;z-index:40;min-height:40px;padding:6px 14px;font-size:14px;background:var(--paper);color:var(--ink);border:2px solid var(--line);box-shadow:0 3px 0 var(--line)}</style><button id="animb" aria-pressed="true">Animations : oui</button>
+
+<style>.codebox{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin:26px 0 6px;padding:18px;border-radius:20px;background:linear-gradient(135deg,#1d4a40,#0f2b26);color:#fff}
+.codebox>div:first-child{flex:1 1 260px}.codebox button{background:var(--gold);color:#1d2a10;box-shadow:0 4px 0 #a8751a}
+.code{flex-basis:100%;display:flex;flex-wrap:wrap;align-items:center;gap:8px;min-height:0}
+.code .c{display:inline-grid;place-items:center;width:54px;height:64px;border-radius:12px;background:#fff;color:#1d4a40;font-size:34px;font-weight:700;box-shadow:0 5px 0 #0004;animation:drop .5s cubic-bezier(.3,1.6,.5,1) backwards}
+.code .c:first-child{background:var(--gold)}.code small{flex-basis:100%;color:#f3d58a}.code .err{color:#ffb4a8}
+.namebox{background:var(--soft);border-radius:18px;padding:4px 16px 14px;margin:18px 0}</style>
+<style>.pad{display:flex;flex-wrap:wrap;align-items:center;gap:16px;background:linear-gradient(135deg,#e6a92e,#f3d58a);color:#2a1d00;border-radius:22px;padding:18px 20px;margin:20px 0;box-shadow:0 8px 0 #0000001f}
+.pad svg{width:56px;height:56px;flex:none;animation:float 3s ease-in-out infinite}.pad div{flex:1 1 240px}
+.pad a.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:10px 20px;border-radius:99px;background:#1d4a40;color:#fff;font-weight:700;text-decoration:none;box-shadow:0 4px 0 #0b2a24;transition:transform .15s}.pad a.btn:hover{transform:translateY(-2px)}
+.code a{color:#f3d58a;font-weight:700}</style>
+<!-- SCENARIO -->
+<style>
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}@media(max-width:820px){.grid3{grid-template-columns:1fr}}
+.pole{display:block;text-decoration:none;border-radius:24px;padding:22px;background:var(--c);color:#fff;transition:transform .2s,box-shadow .2s;position:relative;box-shadow:0 8px 0 #0000002a;overflow:hidden}.pole::before{content:"";position:absolute;right:-40px;top:-40px;width:150px;height:150px;border-radius:50%;background:#ffffff1f}.pole .tag{background:#ffffff33;color:inherit}.pole .bar{background:#ffffff40}.pole .bar i{background:#fff!important}.pole h3{font-size:26px}.pole .go2{display:block;margin-top:14px;font-weight:700;transition:transform .2s}.pole:hover .go2{transform:translateX(6px)}.pole svg.ico{background:#fff;border-radius:50%;padding:7px;width:64px;height:64px;position:relative;box-shadow:0 4px 0 #0000001f}
+.pole:hover{transform:translateY(-4px) rotate(-.4deg);box-shadow:0 14px 28px #0f2b261c}
+.pole h3{margin-top:4px}.pole svg.ico{width:54px;height:54px;float:right;margin:-4px 0 6px 10px}
+.bar{height:10px;border-radius:99px;background:var(--soft);overflow:hidden;margin-top:12px}.bar i{display:block;height:100%;width:0;border-radius:99px;transition:width .7s cubic-bezier(.2,.8,.2,1)}
+.rot{display:grid;grid-template-columns:100px repeat(3,minmax(0,1fr));gap:7px;margin-top:12px}
+.rot div{padding:11px;border-radius:12px;font-weight:700;font-size:15px;text-align:center}
+.rot .h{background:transparent;color:var(--mute);text-align:start}
+.r{background:var(--slate);color:#fff}.v{background:var(--gold);color:#2a1d00}.a{background:var(--coral);color:#fff}
+.me{outline:3px solid var(--ink);outline-offset:2px;animation:pop .45s}
+</style>
+<section class="view band" id="v-accueil-scenario"><div class="wrap">
+ <h2 class="rise">Ta mission dans le magasin</h2>
+ <p class="rise" style="animation-delay:.05s">Tu es équipier(ère) polyvalent(e) du commerce dans un supermarché Intermarché. En décembre, le magasin a vendu les produits du « Loup Mal-Aimé » : peluches des amis du loup, porte-clés, album et cartes à collectionner, sacs réutilisables. Les quantités étaient limitées et le magasin ne sera pas réapprovisionné. Les galettes des rois aux couleurs du loup arrivent, et les soldes d'hiver commencent mercredi 6 janvier.</p>
+ <style>
+#track{margin:20px 0 6px;background:var(--paper);border:2px solid var(--line);border-radius:22px;padding:14px 10px 6px}
+#track svg{width:100%;height:auto;display:block}
+.dash{stroke-dasharray:10 10;animation:dash 1.2s linear infinite}@keyframes dash{to{stroke-dashoffset:-20}}
+.st{animation:fade .6s backwards}@keyframes fade{from{opacity:0}}
+.pole{animation:float 5s ease-in-out infinite}.pole:nth-child(2){animation-delay:-1.6s}.pole:nth-child(3){animation-delay:-3.2s}
+.pole.rise{animation:rise .5s cubic-bezier(.2,.8,.2,1) forwards,float 5s .6s ease-in-out infinite}
+.rot div.fl{animation:flip .5s backwards}
+</style>
+ <div id="track" class="rise"><svg viewBox="0 0 900 150" role="img" aria-label="Parcours de la mission : ouverture commune, trois pôles en rotation, puis bilan">
+  <path id="road" d="M60 95 C190 20 290 140 420 80 S650 20 840 95" stroke="var(--line)" stroke-width="14" fill="none" stroke-linecap="round"/>
+  <path d="M60 95 C190 20 290 140 420 80 S650 20 840 95" stroke="var(--gold)" stroke-width="3" fill="none" class="dash"/>
+  <g font-family="Comic Sans MS,Comic Neue,cursive" font-size="15" font-weight="700" text-anchor="middle" fill="var(--ink)">
+   <g class="st" data-f="0" data-x="60" data-y="95" style="animation-delay:.2s"><circle cx="60" cy="95" r="20" fill="var(--pine)"/><text x="60" y="100" fill="#fff" font-size="14">1</text><text x="60" y="138">Ouverture</text></g>
+   <g class="st" data-f="0.26" data-x="250" data-y="76" style="animation-delay:.4s"><circle cx="250" cy="76" r="20" fill="var(--slate)"/><text x="250" y="81" fill="#fff" font-size="14">R</text><text x="250" y="122">Réserve</text></g>
+   <g class="st" data-f="0.5" data-x="440" data-y="76" style="animation-delay:.6s"><circle cx="440" cy="76" r="20" fill="var(--gold)"/><text x="440" y="81" fill="#2a1d00" font-size="14">V</text><text x="440" y="122">Vitrine</text></g>
+   <g class="st" data-f="0.74" data-x="640" data-y="46" style="animation-delay:.8s"><circle cx="640" cy="46" r="20" fill="var(--coral)"/><text x="640" y="51" fill="#fff" font-size="14">A</text><text x="640" y="92">Accueil</text></g>
+   <g class="st" data-f="1" data-x="840" data-y="95" style="animation-delay:1s"><circle cx="840" cy="95" r="22" fill="var(--gold)"/><path d="M830 88h20v6a10 10 0 01-20 0z M836 104h8v6h-8z" fill="#fff"/><text x="840" y="140">Bilan</text></g>
+  </g>
+  <g id="tcart"><path d="M-14 -10h5l4 14h18l4-10H-7" stroke="var(--coral)" stroke-width="3" fill="var(--paper)" stroke-linejoin="round"/><circle cx="-3" cy="8" r="3" fill="var(--ink)"/><circle cx="11" cy="8" r="3" fill="var(--ink)"/></g>
+ </svg></div>
+ <div class="grid3" style="margin-top:22px">
+  <a class="pole rise" href="#pole-reserve" style="--c:var(--slate);animation-delay:.1s"><svg class="ico" viewBox="0 0 54 54" aria-hidden="true"><rect x="6" y="20" width="42" height="28" rx="3" fill="#bf935d"/><rect x="6" y="20" width="42" height="7" fill="#a47a46"/><path d="M14 10h26l8 10H6z" fill="#d1ab76"/><rect x="20" y="32" width="14" height="8" rx="2" fill="#fff"/></svg><h3>Pôle Réserve</h3><p>Compter les invendus, calculer la démarque, proposer des solutions contre les pertes.</p><span class="tag"><span class="dot d2"></span>B2.5</span><span class="go2">Commencer →</span><div class="bar"><i id="pb-pole-reserve" style="background:var(--slate)"></i></div></a>
+  <a class="pole rise" href="#pole-vitrine" style="--c:var(--gold);color:#2a1d00;animation-delay:.18s"><svg class="ico" viewBox="0 0 54 54" aria-hidden="true"><ellipse cx="27" cy="38" rx="21" ry="8" fill="#d48d2c"/><ellipse cx="27" cy="34" rx="21" ry="8" fill="#f8cd73"/><path d="M15 26l4-12 5 8 3-11 3 11 5-8 4 12z" fill="#f2b33d"/></svg><h3>Pôle Vitrine</h3><p>Démonter l'espace Noël, implanter les galettes, créer une affichette prix conforme.</p><span class="tag"><span class="dot d3"></span>B2.2</span><span class="tag"><span class="dot d3"></span>B2.4</span><span class="go2">Commencer →</span><div class="bar"><i id="pb-pole-vitrine" style="background:var(--gold)"></i></div></a>
+  <a class="pole rise" href="#pole-accueil" style="--c:var(--coral);animation-delay:.26s"><svg class="ico" viewBox="0 0 54 54" aria-hidden="true"><path d="M6 12h30a5 5 0 015 5v12a5 5 0 01-5 5H20l-8 7v-7H6a5 5 0 01-5-5V17a5 5 0 015-5z" fill="#d4503f"/><path d="M48 22h-4v10a8 8 0 01-8 8H24v2a5 5 0 005 5h10l6 5v-5h3a5 5 0 005-5V27a5 5 0 00-5-5z" fill="#f3d58a"/><circle cx="13" cy="23" r="2.5" fill="#fff"/><circle cx="21" cy="23" r="2.5" fill="#fff"/><circle cx="29" cy="23" r="2.5" fill="#fff"/></svg><h3>Pôle Accueil</h3><p>Recevoir les clients de janvier : échange, commande en ligne, arnaque, client mécontent, allergie.</p><span class="tag"><span class="dot d2"></span>B3.2</span><span class="tag"><span class="dot d2"></span>B3.3</span><span class="tag"><span class="dot d1"></span>B3.4</span><span class="go2">Commencer →</span><div class="bar"><i id="pb-pole-accueil" style="background:var(--coral)"></i></div></a>
+ </div>
+ <div class="namebox rise"><label for="prenom">Mon prénom (il sert à créer mes codes de fin de pôle)</label><input id="prenom" autocomplete="off" maxlength="30" style="max-width:320px"></div>
+<div class="pad rise"><svg viewBox="0 0 56 56" aria-hidden="true"><rect x="6" y="8" width="44" height="40" rx="6" fill="#fff"/><rect x="12" y="15" width="14" height="12" rx="2" fill="#4f7488"/><rect x="30" y="15" width="14" height="12" rx="2" fill="#d4503f"/><rect x="12" y="31" width="14" height="11" rx="2" fill="#e6a92e"/><rect x="30" y="31" width="14" height="11" rx="2" fill="#1d4a40"/></svg><div><strong>Tes travaux se rendent sur le Digipad de la classe.</strong><br>À la fin de chaque pôle, dépose ton code et ta production.</div><a class="btn" href="https://digipad.app/p/1769707/a311b203cb5e9" target="_blank" rel="noopener">Ouvrir le Digipad de la classe</a></div>
+ <h3>Ton planning de rotation</h3>
+ <label for="grp">Mon groupe</label>
+ <select id="grp" style="max-width:260px"><option value="">Choisir…</option><option>A</option><option>B</option><option>C</option></select>
+ <div class="rot" id="rot"></div>
+ <p style="color:var(--mute);font-size:15px;margin-top:12px">La séance 1 commence par l'ouverture commune (30 min). Chaque pôle dure une séance d'environ 2 h. Le bilan se fait tous ensemble à la fin de la séance 3.</p>
+ <p style="font-size:15px"><span class="dot d1"></span>Découverte <span class="dot d2"></span>Entraînement <span class="dot d3"></span>Réinvestissement <span class="dot d4"></span>Autonomisation <span class="dot d5"></span>Maîtrise</p>
+</div></section>
+
+<!-- OUVERTURE -->
+<style>.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px}@media(max-width:700px){.two{grid-template-columns:1fr}}
+.box{background:var(--paper);border:2px solid var(--line);border-radius:20px;padding:20px;margin:18px 0}
+.film-card{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:center;background:var(--deep);color:#fff;border-radius:22px;padding:20px;margin:18px 0;text-decoration:none;transition:transform .2s}
+.film-card:hover{transform:scale(1.01)}.film-card .pl{width:70px;height:70px;border-radius:50%;background:var(--coral);display:grid;place-items:center;box-shadow:0 0 0 0 #d4503f88;animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 18px #d4503f00}100%{box-shadow:0 0 0 0 #d4503f00}}
+.film-card small{color:#cfe0da;display:block}</style>
+<section class="view band" id="v-ouverture"><div class="wrap">
+ <h2 class="rise">Ouverture : le loup, une machine commerciale</h2>
+ <p class="rise">Regarde les deux films de Noël d'Intermarché : « Le Mal-Aimé » (Noël 2025) et « Le Mal-Aimé 2 » (diffusé le 5 décembre 2026). Puis complète la grille avec ton îlot.</p>
+ <div class="film-card rise"><a class="pl" href="https://www.youtube.com/watch?v=Mm8IyhCiK8A" target="_blank" rel="noopener" aria-label="Voir Le Mal-Aimé 2 sur YouTube"><svg width="28" height="28" viewBox="0 0 18 18" aria-hidden="true"><path d="M5 3l10 6-10 6z" fill="#fff"/></svg></a><span><a href="https://www.youtube.com/watch?v=Mm8IyhCiK8A" target="_blank" rel="noopener" style="font-size:20px;font-weight:700;color:#fff">Voir « Le Mal-Aimé 2 » sur YouTube</a><small>Le professeur projette aussi « Le Mal-Aimé » (2025) en classe. <a href="https://www.youtube.com/results?search_query=Intermarch%C3%A9+Le+Mal-Aim%C3%A9" style="color:#f3d58a">Rechercher les deux films</a></small></span></div>
+ <div class="two" id="grille"></div>
+ <div class="box rise"><strong>Débat (10 min).</strong> La pub parle de « mieux manger ». Une ONG a porté plainte contre cette campagne et un média a critiqué l'écart entre le message et les produits vendus. Une pub qui fait pleurer suffit-elle à faire venir les clients en magasin ? Que doit faire l'équipe pour que le client ne soit pas déçu une fois sur place ?</div>
+ <div class="codebox"><div><strong>Fin de l'étape ?</strong> Remplis les six questions, puis demande ton code.</div><button class="getcode" data-l="O">Obtenir mon code</button><div class="code" id="code-O" aria-live="polite"></div></div>
+</div></section>
+
+<!-- RESERVE -->
+<style>
+.mission{display:flex;gap:14px;align-items:flex-start;background:var(--paper);border:2px solid var(--line);border-left:8px solid;border-radius:16px;padding:14px 18px;margin:12px 0 22px}
+.mission svg{flex:none;width:42px;height:42px}
+.steps{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 4px}.steps span{background:var(--soft);border-radius:99px;padding:3px 12px;font-size:14px;font-weight:700}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px;margin:12px 0}
+.cards div{background:var(--paper);border:2px dashed var(--line);border-radius:14px;padding:13px;font-size:15px;transform:rotate(var(--r));transition:transform .2s}
+.cards div:hover{transform:rotate(0) scale(1.03)}
+#inv input{min-width:64px;text-align:center}#inv td.n{font-variant-numeric:tabular-nums;font-weight:700}
+.ok{color:var(--ok);font-weight:700}.ko{color:var(--bad);font-weight:700}
+.tot{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:18px 0}.tot div{background:var(--paper);border:2px solid var(--line);border-radius:16px;padding:14px;font-size:15px}.tot b{display:block;font-size:clamp(24px,3.2vw,34px);line-height:1.1;color:light-dark(var(--pine),#f3d58a)}
+@media(max-width:560px){.tot{grid-template-columns:1fr}}
+.chk label{font-weight:400;display:flex;gap:10px;align-items:center;margin:6px 0}.chk input{width:22px;min-height:22px;accent-color:var(--pine)}
+.shake{animation:shake .4s}@keyframes shake{25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+</style>
+<section class="view band" id="v-pole-reserve"><div class="wrap">
+ <h2 class="rise">Pôle Réserve : compter ce qu'il reste</h2>
+ <style>.banner{border-radius:22px;overflow:hidden;margin:4px 0 18px;box-shadow:0 8px 0 #0000001a}.banner svg{display:block;width:100%;height:auto}
+.drop1{animation:drop1 3.6s cubic-bezier(.3,1.5,.5,1) infinite}@keyframes drop1{0%{transform:translateY(-130px)}25%,85%{transform:none}100%{transform:translateY(-130px)}}
+.laser{animation:twk .5s infinite}.scan{animation:float 2s ease-in-out infinite}
+.num1{animation:num1 2.4s infinite;opacity:0}@keyframes num1{0%{opacity:0;transform:translateY(10px)}20%,80%{opacity:1;transform:none}100%{opacity:0}}
+.slide1{animation:slide1 4s cubic-bezier(.2,.8,.2,1) infinite}@keyframes slide1{0%{transform:translateX(-300px)}25%,85%{transform:none}100%{transform:translateX(900px)}}
+.swing2{animation:swing2 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 0}@keyframes swing2{0%,100%{transform:rotate(-7deg)}50%{transform:rotate(7deg)}}
+.spin2{animation:spin2 6s linear infinite;transform-box:fill-box;transform-origin:center}@keyframes spin2{to{transform:rotate(360deg)}}
+.bub1{animation:bub1 3s cubic-bezier(.3,1.6,.5,1) infinite;transform-box:fill-box;transform-origin:20% 100%}@keyframes bub1{0%{transform:scale(0)}15%,80%{transform:scale(1)}95%,100%{transform:scale(0)}}
+</style>
+ <div class="banner rise" style="--bc:var(--slate)"><svg viewBox="0 0 900 120" aria-hidden="true"><rect width="900" height="120" fill="var(--slate)"/><rect y="96" width="900" height="24" fill="#3e5d6e"/><g class="drop1"><rect x="120" y="50" width="70" height="46" fill="#bf935d"/><rect x="120" y="50" width="70" height="8" fill="#a47a46"/></g><g class="drop1" style="animation-delay:.3s"><rect x="200" y="56" width="60" height="40" fill="#d1ab76"/></g><g class="drop1" style="animation-delay:.6s"><rect x="150" y="10" width="64" height="40" fill="#c99d63"/><text x="182" y="36" font-size="11" text-anchor="middle" fill="#3d2a14">À COMPTER</text></g><g class="scan"><rect x="560" y="30" width="34" height="56" rx="6" fill="#20332d"/><rect x="565" y="36" width="24" height="18" rx="2" fill="#9fe3c0"/><line x1="577" y1="86" x2="520" y2="110" stroke="#ff6b5b" stroke-width="3" class="laser"/></g><g font-size="34" font-weight="700" fill="#fff" font-family="Comic Sans MS,Comic Neue,cursive"><text x="660" y="74" class="num1">1</text><text x="700" y="74" class="num1" style="animation-delay:.4s">2</text><text x="740" y="74" class="num1" style="animation-delay:.8s">3</text><text x="780" y="74" class="num1" style="animation-delay:1.2s">…</text></g></svg></div>
+ <div class="mission rise" style="border-left-color:var(--slate)"><svg viewBox="0 0 42 42" aria-hidden="true"><circle cx="21" cy="21" r="20" fill="var(--slate)"/><path d="M12 22l6 6 12-13" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><div><strong>Mission.</strong> Ton responsable veut savoir combien d'articles du loup il reste, et combien ont disparu ou sont abîmés. Tu compares le stock théorique (ce que dit l'informatique) avec ton comptage.<br><span class="tag"><span class="dot d2"></span>B2.5 Lutter contre la démarque et participer aux opérations d'inventaire</span></div></div>
+ <h3>Étape 1 · Lis les fiches de comptage</h3>
+ <p>Ton collègue a compté en rayon et en réserve. Additionne pour chaque article ce qui est vendable et ce qui est abîmé.</p>
+ <div class="cards" id="fiches"></div>
+ <p style="color:var(--mute);font-size:14px">Quantités fictives, créées pour l'exercice. Prix de vente relevés dans la presse (sac : prix approximatif).</p>
+ <h3>Étape 2 · Remplis le tableau de démarque</h3>
+ <div class="scroll"><table id="inv" class="stack"><thead><tr><th>Article</th><th>Prix TTC</th><th>Stock théorique</th><th>Vendables comptés</th><th>Abîmés comptés</th><th>Démarque connue</th><th>Démarque inconnue</th></tr></thead><tbody></tbody></table></div>
+ <div class="tot"><div>Démarque connue<b id="tc">0,00 €</b></div><div>Démarque inconnue<b id="ti">0,00 €</b></div><div>Articles manquants<b id="tm">0</b></div></div>
+ <button id="verif">Vérifier mes comptages</button> <span id="verifr" aria-live="polite"></span>
+ <h3>Étape 3 · Analyse</h3>
+ <label for="r1">Quel article a la plus forte démarque inconnue en quantité ? Pourquoi, d'après toi ?</label><textarea id="r1"></textarea>
+ <div class="chk"><p><strong>Quelles causes peuvent expliquer la démarque inconnue ?</strong> (plusieurs réponses)</p><div id="causes"></div></div>
+ <label for="r2">Propose deux actions concrètes pour protéger les porte-clés et les petits articles.</label><textarea id="r2"></textarea>
+ <label for="r3">Que fais-tu des articles abîmés ? Qui préviens-tu ?</label><textarea id="r3"></textarea>
+ <label for="r4">Des sacs vendus environ 2 € en magasin sont revendus jusqu'à 26 € sur Vinted. Est-ce un problème pour le magasin ? Explique.</label><textarea id="r4"></textarea>
+ <div class="codebox"><div><strong>Fin de l'étape ?</strong> Clique d'abord sur « Vérifier mes comptages ».</div><button class="getcode" data-l="R">Obtenir mon code</button><div class="code" id="code-R" aria-live="polite"></div></div>
+</div></section>
+
+<!-- VITRINE -->
+<style>
+#tri td:last-child{min-width:150px}
+.aff{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start}@media(max-width:760px){.aff{grid-template-columns:1fr}}
+#prev{background:#fff;color:#111;border-radius:16px;overflow:hidden;box-shadow:0 10px 30px #0003;max-width:380px;transform:rotate(-1.5deg);transition:transform .25s}
+#prev.bump{animation:bump .35s}@keyframes bump{50%{transform:rotate(1deg) scale(1.04)}}
+#prev .t{background:#d4503f;color:#fff;font-weight:700;font-size:22px;padding:12px 16px}#prev .b{padding:16px}
+#prev .p{font-weight:700;font-size:58px;line-height:1}#prev .k{font-size:17px;color:#333;margin-top:6px}#prev .m{font-size:15px;color:#444;margin-top:10px}
+.opt label{font-weight:400;display:flex;gap:10px;align-items:flex-start;margin:8px 0;padding:12px;border:2px solid var(--line);border-radius:14px;background:var(--paper);cursor:pointer;transition:border-color .2s,transform .15s}
+.opt label:hover{transform:translateX(3px)}.opt label:has(input:checked){border-color:var(--gold);background:light-dark(#fff6df,#2d2a17)}
+.opt input{width:22px;min-height:22px;flex:none;margin-top:2px;accent-color:var(--pine)}
+</style>
+<section class="view band" id="v-pole-vitrine"><div class="wrap">
+ <h2 class="rise">Pôle Vitrine : de Noël aux galettes des rois</h2>
+ <div class="banner rise"><svg viewBox="0 0 900 120" aria-hidden="true"><rect width="900" height="120" fill="var(--gold)"/><rect x="80" y="84" width="740" height="10" rx="4" fill="#a8751a"/><g class="slide1"><ellipse cx="200" cy="74" rx="44" ry="11" fill="#d48d2c"/><ellipse cx="200" cy="68" rx="44" ry="11" fill="#f8cd73"/><path d="M180 58l5-14 6 9 9-14 9 14 6-9 5 14z" fill="#fff"/></g><g class="slide1" style="animation-delay:.4s"><ellipse cx="330" cy="74" rx="44" ry="11" fill="#d48d2c"/><ellipse cx="330" cy="68" rx="44" ry="11" fill="#f8cd73"/></g><g class="swing2"><line x1="520" y1="0" x2="520" y2="26" stroke="#5a4210" stroke-width="2"/><rect x="470" y="26" width="100" height="50" rx="8" fill="#fff"/><rect x="470" y="26" width="100" height="14" rx="7" fill="#d4503f"/><text x="520" y="66" font-size="18" font-weight="700" text-anchor="middle" fill="#20332d" font-family="Comic Sans MS,Comic Neue,cursive">7,90 €</text></g><g class="spin2"><path d="M720 20l8 20 22 2-17 14 5 21-18-11-18 11 5-21-17-14 22-2z" fill="#fff"/></g></svg></div>
+ <div class="mission rise" style="border-left-color:var(--gold)"><svg viewBox="0 0 42 42" aria-hidden="true"><circle cx="21" cy="21" r="20" fill="var(--gold)"/><path d="M11 27l4-12 4 7 2-10 2 10 4-7 4 12z" fill="#fff"/></svg><div><strong>Mission.</strong> L'espace Noël du loup est en entrée de magasin. Tu dois le désimplanter, décider de ce qui reste, implanter les galettes des rois et créer leur affichette prix.<br><span class="tag"><span class="dot d3"></span>B2.2 Mettre en valeur</span><span class="tag"><span class="dot d3"></span>B2.4 Signalétique</span></div></div>
+ <h3>Étape 1 · Trier l'ILV et la PLV</h3>
+ <p>Pour chaque élément, choisis : retirer, garder, modifier ou installer. Une information périmée trompe le client.</p>
+ <div class="scroll"><table id="tri" class="stack"><thead><tr><th>Élément</th><th>Ma décision</th></tr></thead><tbody></tbody></table></div>
+ <p style="margin-top:12px"><button id="vtri">Vérifier mon tri</button> <span id="vtrir" aria-live="polite"></span></p>
+ <h3>Étape 2 · Choisir l'emplacement des galettes</h3>
+ <div class="opt" id="empl"></div>
+ <label for="v2">Justifie ton choix avec au moins deux arguments (passage, visibilité, achat d'impulsion, conservation…).</label><textarea id="v2"></textarea>
+ <label for="v3">Quels facteurs d'ambiance gardes-tu ou ajoutes-tu pour théâtraliser l'espace en janvier ?</label><textarea id="v3"></textarea>
+ <h3>Étape 3 · Créer l'affichette prix</h3>
+ <div class="aff">
+  <div>
+   <label for="a-nom">Dénomination du produit</label><input id="a-nom" value="Galette des rois frangipane">
+   <label for="a-poids">Poids net (g)</label><input id="a-poids" type="number" inputmode="numeric" value="500">
+   <label for="a-prix">Prix de vente TTC (€)</label><input id="a-prix" type="number" inputmode="decimal" step="0.01" value="7.90">
+   <label for="a-parts">Nombre de parts</label><input id="a-parts" type="number" inputmode="numeric" value="6">
+   <label for="a-plus">Mention commerciale (courte)</label><input id="a-plus" value="Avec fève et couronne">
+   <p style="color:var(--mute);font-size:14px">Poids et prix fictifs : le prix réel n'était pas publié au 12 décembre 2026.</p>
+  </div>
+  <div>
+   <div id="prev" aria-live="polite"><div class="t" id="p-nom"></div><div class="b"><div class="p" id="p-prix"></div><div class="k" id="p-kg"></div><div class="m" id="p-m"></div></div></div>
+   <div class="chk"><p><strong>Mon affichette est conforme si :</strong></p><div id="conf"></div></div>
+  </div>
+ </div>
+ <div class="codebox"><div><strong>Fin de l'étape ?</strong> Vérifie ton tri et coche les critères de ton affichette.</div><button class="getcode" data-l="V">Obtenir mon code</button><div class="code" id="code-V" aria-live="polite"></div></div>
+</div></section>
+
+<!-- ACCUEIL -->
+<style>
+.cl{background:var(--paper);border:2px solid var(--line);border-radius:20px;padding:20px;margin:16px 0}
+.cl h3{margin-top:0;display:flex;align-items:center;gap:10px}.cl h3 .num{flex:none;width:36px;height:36px;border-radius:50%;background:var(--coral);color:#fff;display:grid;place-items:center;font-size:17px}
+.who{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 12px}
+.who button.on{background:var(--coral);color:#fff;border-color:var(--coral);box-shadow:0 4px 0 #8f2f24}
+.card{background:var(--soft);border-radius:14px;padding:14px;min-height:80px}
+.card.show{animation:flip .45s}@keyframes flip{0%{transform:perspective(600px) rotateY(80deg);opacity:0}100%{transform:none;opacity:1}}
+.timer{display:flex;align-items:center;gap:12px;margin:12px 0}.timer svg{width:54px;height:54px;flex:none}.timer .tt{font-size:24px;font-weight:700;font-variant-numeric:tabular-nums;min-width:3.2em}
+.timer .tc{fill:none;stroke:var(--coral);stroke-width:6;stroke-linecap:round;transform:rotate(-90deg);transform-origin:27px 27px;transition:stroke-dashoffset 1s linear}
+details summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}
+.obs{display:flex;flex-wrap:wrap;gap:4px 18px}.obs label{font-weight:400;display:flex;gap:8px;align-items:center;margin:4px 0}.obs input{width:22px;min-height:22px;accent-color:var(--coral)}
+.played{display:flex;gap:10px;align-items:center;font-weight:700;margin-top:10px}.played input{width:24px;min-height:24px;accent-color:var(--ok)}
+</style>
+<section class="view band" id="v-pole-accueil"><div class="wrap">
+ <h2 class="rise">Pôle Accueil : les clients de janvier</h2>
+ <div class="banner rise"><svg viewBox="0 0 900 120" aria-hidden="true"><rect width="900" height="120" fill="var(--coral)"/><g class="bub1"><path d="M120 24h150a14 14 0 0114 14v26a14 14 0 01-14 14h-110l-20 18v-18h-20a14 14 0 01-14-14V38a14 14 0 0114-14z" fill="#fff"/><text x="195" y="58" font-size="18" font-weight="700" text-anchor="middle" fill="#20332d" font-family="Comic Sans MS,Comic Neue,cursive">Bonjour !</text></g><g class="bub1" style="animation-delay:1s"><path d="M380 20h180a14 14 0 0114 14v26a14 14 0 01-14 14h-20v18l-20-18h-140a14 14 0 01-14-14V34a14 14 0 0114-14z" fill="#f3d58a"/><text x="470" y="54" font-size="16" font-weight="700" text-anchor="middle" fill="#20332d" font-family="Comic Sans MS,Comic Neue,cursive">Je peux vous aider ?</text></g><g class="bub1" style="animation-delay:2s"><circle cx="700" cy="58" r="34" fill="#fff"/><circle cx="688" cy="52" r="4" fill="#20332d"/><circle cx="712" cy="52" r="4" fill="#20332d"/><path d="M684 66q16 12 32 0" stroke="#d4503f" stroke-width="4" fill="none" stroke-linecap="round"/></g></svg></div>
+ <div class="mission rise" style="border-left-color:var(--coral)"><svg viewBox="0 0 42 42" aria-hidden="true"><circle cx="21" cy="21" r="20" fill="var(--coral)"/><circle cx="15" cy="20" r="2.6" fill="#fff"/><circle cx="27" cy="20" r="2.6" fill="#fff"/><path d="M14 27q7 6 14 0" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/></svg><div><strong>Mission.</strong> Tu tiens l'accueil du magasin. Par trois : un client, un équipier, un observateur. On tourne à chaque situation. Chacun ouvre seulement sa carte. Lance le chrono : 3 minutes par situation.<br><span class="tag"><span class="dot d2"></span>B3.2 Prendre contact</span><span class="tag"><span class="dot d2"></span>B3.3 Parcours omnicanal</span><span class="tag"><span class="dot d1"></span>B3.4 Réclamation</span></div></div>
+ <div id="clients"></div>
+ 
+ <div class="codebox"><div><strong>Fin de l'étape ?</strong> Coche « Situation jouée » pour chaque situation.</div><button class="getcode" data-l="A">Obtenir mon code</button><div class="code" id="code-A" aria-live="polite"></div></div>
+ <p style="color:var(--mute);font-size:14px">Clients fictifs. Faits sur les produits relevés dans la presse au 12 décembre 2026.</p>
+</div></section>
+
+<!-- BILAN -->
+<style>
+.trophies{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin:16px 0 8px}
+@media(max-width:700px){.trophies{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.tro{background:var(--paper);border:2px dashed var(--line);border-radius:18px;padding:14px;text-align:center;font-size:14px;color:var(--mute)}
+.tro svg{width:58px;height:58px;display:block;margin:0 auto 6px;filter:grayscale(1);opacity:.35}
+.tro.won{border:2px solid var(--gold);color:var(--ink);background:light-dark(#fff6df,#2d2a17)}.tro.won svg{filter:none;opacity:1;animation:pop .6s}
+.tro b{display:block;font-size:15px;color:var(--ink)}
+</style>
+<section class="view band" id="v-bilan"><div class="wrap">
+ <h2 class="rise">Bilan : où j'en suis</h2>
+ <div class="trophies" id="trophies"></div>
+ <p>Pour chaque compétence, choisis ton niveau honnêtement. Ton professeur complète ensuite. Puis prépare une trace pour ton CPro : <strong>je réalise</strong> (l'activité du pôle), <strong>je garde une trace</strong> (ma production), <strong>j'identifie</strong> (la situation et la compétence), <strong>j'analyse</strong> (ce que j'ai fait, pourquoi, avec quel résultat).</p>
+ <div class="scroll"><table id="auto" class="stack"><thead><tr><th>Compétence</th><th>Niveau visé</th><th>Je pense être…</th></tr></thead><tbody></tbody></table></div>
+ <label for="b1">Ce que j'ai le mieux réussi, et pourquoi</label><textarea id="b1"></textarea>
+ <label for="b2">Ce que je veux améliorer avant la PFMP1</label><textarea id="b2"></textarea>
+ <label for="b4">J'analyse ma trace : ce que j'ai fait, pourquoi, avec quels outils et quel résultat</label><textarea id="b4"></textarea>
+ <label for="b3">La trace que je garde pour mon CPro</label>
+ <select id="b3"><option value="">Choisir…</option><option>Tableau de démarque et analyse (Pôle Réserve)</option><option>Affichette prix conforme (Pôle Vitrine)</option><option>Grille d'observation d'un jeu de rôle (Pôle Accueil)</option><option>Grille d'analyse de la publicité (Ouverture)</option></select>
+ <div class="pad rise"><svg viewBox="0 0 56 56" aria-hidden="true"><rect x="6" y="8" width="44" height="40" rx="6" fill="#fff"/><rect x="12" y="15" width="14" height="12" rx="2" fill="#4f7488"/><rect x="30" y="15" width="14" height="12" rx="2" fill="#d4503f"/><rect x="12" y="31" width="14" height="11" rx="2" fill="#e6a92e"/><rect x="30" y="31" width="14" height="11" rx="2" fill="#1d4a40"/></svg><div><strong>Dépose ton travail sur le Digipad de la classe.</strong><br>Clique sur « Copier toutes mes réponses », puis colle-les dans une nouvelle capsule avec ton prénom et tes codes. Tu peux aussi y ajouter une photo de ton affichette.</div><a class="btn" href="https://digipad.app/p/1769707/a311b203cb5e9" target="_blank" rel="noopener">Ouvrir le Digipad de la classe</a></div>
+ <p style="margin-top:18px"><button id="copy">Copier toutes mes réponses</button> <button class="ghost" id="raz">Tout effacer</button> <span id="copyr" aria-live="polite"></span></p>
+ <p style="color:var(--mute);font-size:14px">Tes réponses sont gardées dans ce navigateur seulement. Copie-les dans ton document de suivi avant de changer d'ordinateur.</p>
+</div></section>
+
+<!-- RESSOURCES -->
+<style>.res{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}@media(max-width:760px){.res{grid-template-columns:1fr}}
+.res article{background:var(--paper);border:2px solid var(--line);border-radius:20px;padding:20px;transition:transform .2s}.res article:hover{transform:translateY(-3px)}
+.res h3{margin-top:0;display:flex;align-items:center;gap:10px}.res h3 i{width:14px;height:14px;border-radius:4px;flex:none;transform:rotate(12deg)}
+.res ul,.res ol{padding-left:1.2em;margin:.4em 0}
+.f{font-weight:700;font-size:18px;background:var(--soft);border-radius:12px;padding:12px;margin:8px 0}</style>
+<section class="view band" id="v-ressources"><div class="wrap">
+ <h2 class="rise">Ressources</h2>
+ <div class="res">
+  <article class="rise" id="m-demarque"><h3><i style="background:var(--slate)"></i>La démarque</h3><p>La démarque, c'est l'écart entre le stock théorique et le stock réel. Elle fait perdre de l'argent au magasin.</p><ul><li><strong>Démarque connue</strong> : on sait pourquoi le produit est perdu (casse, produit abîmé, date dépassée). On la constate et on l'enregistre.</li><li><strong>Démarque inconnue</strong> : le produit a disparu sans explication (vol externe ou interne, erreur de réception, erreur de caisse, erreur de comptage).</li></ul><div class="f">Démarque inconnue = stock théorique − vendables − abîmés</div><p>Moyens de lutte : antivols, implantation des petits articles à la vue de l'équipe, rangement soigné, contrôle à la réception, comptages réguliers.</p></article>
+  <article class="rise" id="m-kg"><h3><i style="background:var(--gold)"></i>Le prix au kilo</h3><p>Pour un produit préemballé, l'affichette indique le prix de vente et le prix à l'unité de mesure. Le client peut ainsi comparer des produits de poids différents.</p><div class="f">Prix au kg = prix de vente ÷ poids en kg</div><p>Exemple : 7,90 € pour 500 g. 500 g = 0,5 kg. 7,90 ÷ 0,5 = 15,80 €/kg.</p><p>Attention : on convertit toujours les grammes en kilos avant de diviser (1 kg = 1 000 g).</p></article>
+  <article class="rise" id="m-aff"><h3><i style="background:var(--gold)"></i>Une affichette prix conforme</h3><ul><li>Dénomination claire du produit</li><li>Prix de vente TTC en euros, bien lisible</li><li>Prix au kilo (ou au litre)</li><li>Quantité ou poids net</li><li>Prix identique à celui de la caisse</li><li>Aucune information périmée (opération terminée = affiche retirée)</li></ul></article>
+  <article class="rise" id="m-accueil"><h3><i style="background:var(--coral)"></i>Accueillir un client</h3><ol><li>Saluer : « Bonjour », sourire, regarder le client</li><li>Écouter sans couper la parole</li><li>Reformuler : « Si je comprends bien, vous… »</li><li>Répondre ou chercher la solution (ou la bonne personne)</li><li>Vérifier : « Est-ce que cela vous convient ? »</li><li>Prendre congé : « Bonne journée, à bientôt »</li></ol></article>
+  <article class="rise" id="m-recla"><h3><i style="background:var(--coral)"></i>Traiter une réclamation</h3><ol><li>Rester calme, ne pas le prendre pour soi</li><li>Laisser le client s'exprimer jusqu'au bout</li><li>Reformuler et comprendre sa gêne : « Je comprends que ce soit décevant »</li><li>Proposer une solution possible, sans promettre ce qu'on ne peut pas tenir</li><li>Passer le relais au responsable si la solution dépasse son rôle</li><li>Remercier et conclure poliment</li></ol></article>
+  <article class="rise" id="m-loi"><h3><i style="background:var(--coral)"></i>Échange et retour : ce qu'il faut savoir</h3><ul><li><strong>Achat en magasin</strong> : le magasin n'est pas obligé d'échanger ou de rembourser un produit qui n'a pas de défaut. S'il le fait, c'est un geste commercial selon sa propre politique (souvent avec le ticket et dans un délai).</li><li><strong>Produit défectueux</strong> : la garantie légale de conformité s'applique.</li><li><strong>Achat à distance (internet)</strong> : le client a en général 14 jours pour se rétracter, à compter de la réception du produit.</li></ul></article>
+  <article class="rise" id="m-arnaque"><h3><i style="background:var(--coral)"></i>Repérer un faux site</h3><ul><li>L'adresse du site n'est pas celle de l'enseigne officielle</li><li>Le produit est vendu alors que l'enseigne dit qu'il n'est pas encore sorti</li><li>Prix trop bas ou trop haut, compte à rebours, pression pour payer</li><li>Pas de mentions légales, pas de contact clair</li><li>Paiement demandé par virement ou carte cadeau</li></ul><p>Conseils au client : contacter sa banque, garder les preuves, demander de l'aide sur <a href="https://www.cybermalveillance.gouv.fr">cybermalveillance.gouv.fr</a>.</p></article>
+  <article class="rise" id="m-mots"><h3><i style="background:var(--pine)"></i>Mots du métier</h3><ul><li><strong>ILV</strong> : information sur le lieu de vente (prix, rayon, horaires)</li><li><strong>PLV</strong> : publicité sur le lieu de vente (affiche, présentoir, kakémono)</li><li><strong>Théâtralisation</strong> : mise en scène de l'espace pour créer une ambiance</li><li><strong>Réassort</strong> : réapprovisionnement d'un produit</li><li><strong>Rupture</strong> : plus de produit disponible</li><li><strong>Précommande</strong> : commande d'un produit avant sa sortie</li></ul></article>
+ </div>
+ <h3>Sources des faits réels</h3>
+ <p style="font-size:15px">Relevés le 12 décembre 2026 : <a href="https://touteslesbox.fr/?p=169160">amis du loup, porte-clés, album, galettes</a> · <a href="https://touteslesbox.fr/?p=171823">limitation des achats, sacs revendus</a> · <a href="https://geekslands.fr/peluche-louveteau-intermarche-precommande/">précommande du louveteau</a> · <a href="https://www.parismatch.be/culture/programmes/2026/12/06/le-loup-mal-aime-dintermarche-est-de-retour-dans-une-nouvelle-publicite-video-MZXPBCIFAVECXOGSKRV7IRRJ7M/">Le Mal-Aimé 2</a> · <a href="https://www.cbnews.fr/node/97526">alerte sur les faux sites</a> · <a href="https://www.parismatch.be/actualites/societe/2025/12/24/la-publicite-de-noel-dintermarche-visee-par-une-plainte-venant-dune-ong-elle-denonce-une-campagne-deloyale-malhonnete-et-mensongere-5LAFMY2UJJA5FJTRCC35ZUL6VM/">plainte de l'ONG Bloom</a> · <a href="https://reporterre.net/Pub-d-Intermarche-ce-que-le-conte-de-Noel-ne-dit-pas">critique de Reporterre</a> · <a href="https://www.mediaterranee.com/guides/soldes-dhiver-2027-du-6-janvier-au-2-fevrier-sauf-dans-neuf-territoires">soldes d'hiver 2027</a></p>
+</div></section>
+
+<!-- PROF -->
+<section class="view band" id="v-coin-prof"><div class="wrap"><style>.lock{max-width:520px;margin:0 auto;text-align:center}.lock svg{width:90px;height:90px;animation:float 3s ease-in-out infinite}.vbox{background:var(--soft);border-radius:20px;padding:20px;margin:10px 0 24px}.vrow{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}@media(max-width:560px){.vrow{grid-template-columns:1fr}}</style>
+ <div id="profbox"><div class="lock"><svg viewBox="0 0 90 90" aria-hidden="true"><rect x="18" y="40" width="54" height="40" rx="8" fill="var(--gold)"/><path d="M28 40V28a17 17 0 0134 0v12" stroke="var(--pine)" stroke-width="8" fill="none"/><circle cx="45" cy="58" r="6" fill="var(--pine)"/><rect x="42" y="60" width="6" height="12" rx="3" fill="var(--pine)"/></svg>
+ <h2 style="display:block">Espace enseignant</h2><p>Cet espace est réservé au professeur.</p>
+ <label for="pcode">Code enseignant</label><input id="pcode" type="password" autocomplete="off">
+ <p><button id="punlock">Déverrouiller</button></p><p id="pmsg" aria-live="polite"></p></div></div>
+ <script type="application/json" id="pblob">{"s": "s7Wuv64up3Ph2dFhULVxnA==", "i": "P3rj6uPScGKGiqI3", "c": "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"}</script>
+</div></section>
+
+<style>
+#mas{position:fixed;right:14px;bottom:14px;z-index:40;display:flex;align-items:flex-end;gap:8px;pointer-events:none}
+#mas .bub{pointer-events:auto;max-width:250px;background:var(--paper);color:var(--ink);border:2px solid var(--line);border-radius:18px 18px 4px 18px;padding:10px 14px;font-size:15px;box-shadow:0 8px 24px #0f2b2622;transform-origin:100% 100%;animation:pop .4s}
+#mas .bub.hide{display:none}
+#mas button{pointer-events:auto;width:76px;height:76px;padding:0;border-radius:50%;background:var(--gold);box-shadow:0 5px 0 #a8751a;animation:hop 2.8s ease-in-out infinite}
+#mas button svg{width:58px;height:58px}#mas.jump button{animation:jump .7s}
+@keyframes hop{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}@keyframes jump{30%{transform:translateY(-34px) rotate(-12deg)}60%{transform:translateY(0) rotate(8deg)}}
+.eyes{animation:blink 4s infinite;transform-box:fill-box;transform-origin:center}@keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+@media(max-width:600px){#mas button{width:58px;height:58px}#mas button svg{width:44px;height:44px}#mas .bub{max-width:190px;font-size:14px}}
+#inv tr.flash td{animation:flash .6s}@keyframes flash{0%{background:#f3d58a66}}
+.ring.done .fg{stroke:var(--ok)}.ring.done{animation:pop .5s;filter:drop-shadow(0 0 4px #5fd39a)}
+.timer.hurry .tt{color:var(--coral);animation:beat .5s infinite}@keyframes beat{50%{transform:scale(1.15)}}
+.timer.end{animation:shake .5s 2}
+.tro.won{position:relative;overflow:hidden}.tro.won::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 35%,#ffffff99 50%,transparent 65%);animation:sheen 3.5s infinite}
+.res article:hover h3 i{animation:spin 1s}
+#tb b.tick{animation:pop .4s}
+</style>
+<div id="mas"><div class="bub" id="bub" aria-live="polite"></div><button id="masb" aria-label="Afficher ou cacher les conseils de Caddie"><svg viewBox="0 0 60 60" aria-hidden="true"><path d="M6 14h7l6 24h26l6-17H16" stroke="#20332d" stroke-width="3.5" fill="#fff" stroke-linejoin="round" stroke-linecap="round"/><g class="eyes"><circle cx="27" cy="27" r="3.2" fill="#20332d"/><circle cx="39" cy="27" r="3.2" fill="#20332d"/></g><path d="M28 32q5 4 10 0" stroke="#d4503f" stroke-width="2.5" fill="none" stroke-linecap="round"/><circle cx="22" cy="45" r="4" fill="#20332d"/><circle cx="42" cy="45" r="4" fill="#20332d"/></svg></button></div>
+<style>footer{background:var(--deep);color:#cfe0dc;font-size:14px}footer p{margin:0 auto;max-width:1180px}#fx{position:fixed;inset:0;pointer-events:none;z-index:50;width:100%;height:100%}</style>
+<footer class="band"><p><a href="#coin-prof" style="color:#cfe0dc;opacity:.5;font-size:13px">Espace enseignant</a> · Scénario 1CAP EPC · Activité flash de janvier 2027 · Les films, la marque et le personnage appartiennent à leur auteur ; cette page les étudie comme cas commercial.</p></footer>
+<canvas id="fx" aria-hidden="true"></canvas>
+<style id="fond">
+body{background:radial-gradient(ellipse at 15% 0%,#2a7a62 0%,transparent 45%),radial-gradient(ellipse at 90% 30%,#6b4d14 0%,transparent 40%),radial-gradient(ellipse at 50% 100%,#3f2a5a 0%,transparent 55%),linear-gradient(180deg,#0e2925,#173f37 40%,#12302b);background-attachment:fixed}
+body::before{content:"";position:fixed;inset:-180px;z-index:-2;background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22180%22%20height%3D%22180%22%20viewBox%3D%220%200%20180%20180%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20opacity%3D%22.13%22%3E%3Cpath%20d%3D%22M30%2018v24M18%2030h24M21%2021l18%2018M39%2021L21%2039%22/%3E%3Cpath%20d%3D%22M120%20100v18M111%20109h18M114%20103l12%2012M126%20103l-12%2012%22/%3E%3C/g%3E%3Cg%20fill%3D%22%23f3d58a%22%20opacity%3D%22.16%22%3E%3Cpath%20d%3D%22M140%2022l3%208%208%201-6%205%202%208-7-4-7%204%202-8-6-5%208-1z%22/%3E%3Cpath%20d%3D%22M40%20120l4-12%205%208%204-10%204%2010%205-8%204%2012z%22/%3E%3C/g%3E%3Cg%20fill%3D%22%23fff%22%20opacity%3D%22.12%22%3E%3Ccircle%20cx%3D%2290%22%20cy%3D%2250%22%20r%3D%222%22/%3E%3Ccircle%20cx%3D%22160%22%20cy%3D%22160%22%20r%3D%222.5%22/%3E%3Ccircle%20cx%3D%2220%22%20cy%3D%22165%22%20r%3D%221.6%22/%3E%3Ccircle%20cx%3D%22100%22%20cy%3D%22160%22%20r%3D%221.4%22/%3E%3C/g%3E%3C/svg%3E");animation:pat 50s linear infinite;pointer-events:none}
+@keyframes pat{to{transform:translate(180px,180px)}}
+#psnow{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+#hills{position:fixed;left:0;right:0;bottom:0;width:100%;height:auto;z-index:-1;pointer-events:none}
+.view>.wrap{background:var(--paper);border-radius:32px;padding:clamp(18px,3.4vw,44px);box-shadow:0 24px 60px #0007,0 0 0 4px #ffffff14;position:relative}
+.view>.wrap::before{content:"";position:absolute;left:28px;right:28px;top:-10px;height:22px;border-radius:14px;background:repeating-linear-gradient(90deg,#fff 0 22px,#eaf3f0 22px 44px);box-shadow:0 4px 0 #0000001a}
+.view.band{padding-block:clamp(36px,5vw,72px)}
+footer{background:#0a1f1c!important;padding-bottom:110px!important}
+</style>
+<svg id="hills" viewBox="0 0 1440 160" preserveAspectRatio="none" aria-hidden="true"><path d="M0 110 Q180 60 360 100 T720 90 T1080 100 T1440 80 V160 H0Z" fill="#1d4a40" opacity=".9"/><path d="M0 130 Q240 90 480 125 T960 120 T1440 115 V160 H0Z" fill="#e9f1ee" opacity=".92"/><g fill="#123b36"><path d="M90 128 l18-50 18 50z"/><path d="M1300 122 l16-44 16 44z"/><path d="M1340 126 l12-34 12 34z"/></g></svg>
+<canvas id="psnow" aria-hidden="true"></canvas>
+
+
+<script>
+{
+const K='loup-janv-v1';
+let st={};
+try{st=JSON.parse(localStorage.getItem(K)||'{}')}catch(e){st={}}
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(st))}catch(e){}};
+const $=s=>document.querySelector(s);
+const eur=n=>n.toFixed(2).replace('.',',')+' €';
+let RM=false;try{RM=localStorage.getItem('loup-anim')==='off'}catch(e){}document.documentElement.classList.toggle('calm',RM);
+
+/* neige + horloge */
+if(!RM){const g=$('#snow');let h='';for(let i=0;i<34;i++){const x=Math.random()*520,r=1+Math.random()*2.4,d=6+Math.random()*8,dl=-Math.random()*d;h+=`<circle class="flake" cx="${x.toFixed(0)}" cy="${(-10-Math.random()*20).toFixed(0)}" r="${r.toFixed(1)}" opacity="${(.5+Math.random()*.5).toFixed(2)}" style="animation-duration:${d.toFixed(1)}s;animation-delay:${dl.toFixed(1)}s"/>`}g.innerHTML=h;
+ let m=0;setInterval(()=>{m=(m+1)%60;$('#hh').textContent='8 h '+String(m).padStart(2,'0')},1500)}
+
+/* neige sur toute la page */
+{const c=$('#psnow'),x=c.getContext('2d');let W,H,F=[];const size=()=>{W=c.width=innerWidth;H=c.height=innerHeight;F=Array.from({length:Math.round(W/14)},()=>({x:Math.random()*W,y:Math.random()*H,r:.8+Math.random()*2.6,v:.3+Math.random()*1,w:Math.random()*6.28}))};size();addEventListener('resize',size);let t=0;
+ const run=()=>{x.clearRect(0,0,W,H);if(!RM){t+=.008;x.fillStyle='#fff';for(const f of F){f.y+=f.v;f.x+=Math.sin(t+f.w)*.5+.15;if(f.y>H+4){f.y=-4;f.x=Math.random()*W}if(f.x>W+4)f.x=-4;x.globalAlpha=.25+f.r/5;x.beginPath();x.arc(f.x,f.y,f.r,0,6.283);x.fill()}x.globalAlpha=1}requestAnimationFrame(run)};requestAnimationFrame(run)}
+/* neige sur tout le bandeau */
+{const c=$('#hsnow'),x=c.getContext('2d'),hero=$('#hero');let W,H,F=[];const size=()=>{W=c.width=hero.clientWidth;H=c.height=hero.clientHeight;F=Array.from({length:Math.round(W/9)},()=>({x:Math.random()*W,y:Math.random()*H,r:1+Math.random()*3.2,v:.5+Math.random()*1.4,w:Math.random()*6.28}))};
+ const ro=new ResizeObserver(size);ro.observe(hero);let t=0;
+ const run=()=>{x.clearRect(0,0,W,H);if(!RM){t+=.01;x.fillStyle='#ffffff';for(const f of F){f.y+=f.v;f.x+=Math.sin(t+f.w)*.6+.25;if(f.y>H+5){f.y=-5;f.x=Math.random()*W}if(f.x>W+5)f.x=-5;x.globalAlpha=.35+f.r/6;x.beginPath();x.arc(f.x,f.y,f.r,0,6.283);x.fill()}x.globalAlpha=1}requestAnimationFrame(run)};requestAnimationFrame(run)}
+/* bouton animations */
+{const b=$('#animb');const set=()=>{b.textContent='Animations : '+(RM?'non':'oui');b.setAttribute('aria-pressed',String(!RM));document.documentElement.classList.toggle('calm',RM)};set();
+ b.onclick=()=>{RM=!RM;try{localStorage.setItem('loup-anim',RM?'off':'on')}catch(e){}set();if(!RM)location.reload()}}
+/* rideau d'ouverture */
+{let seen=false;try{seen=sessionStorage.getItem('loup-intro')==='1'}catch(e){}
+ const it=$('#intro');if(!RM&&!seen){it.classList.add('on');let n=3;const open=()=>{clearInterval(h);it.classList.add('up');try{sessionStorage.setItem('loup-intro','1')}catch(e){}setTimeout(()=>{it.classList.remove('on');boom()},1100)};
+  const h=setInterval(()=>{n--;const c=$('#cd');if(n<=0){c.textContent='Go !';c.classList.remove('tick');void c.offsetWidth;c.classList.add('tick');setTimeout(open,500);clearInterval(h)}else{c.textContent=n;c.classList.remove('tick');void c.offsetWidth;c.classList.add('tick')}},900);
+  $('#skip').onclick=open}}
+/* titre lettre par lettre */
+{const h=$('#hero h1'),t=h.firstChild;if(!RM&&t.nodeType===3){const sp=document.createElement('span');sp.innerHTML=[...t.textContent].map((c,i)=>c===' '?' ':`<span class="ch" style="animation-delay:${i*.05}s">${c}</span>`).join('');h.replaceChild(sp,t)}}
+/* texte qui s'écrit + compteurs */
+if(!RM){const el=$('#intro-txt'),full=el.textContent;el.textContent='';el.classList.add('caret');let i=0;const ty=setInterval(()=>{i+=2;el.textContent=full.slice(0,i);if(i>=full.length){clearInterval(ty);el.classList.remove('caret')}},18);
+ for(const b of document.querySelectorAll('.stats b')){const n=+b.dataset.n;let k=0;b.textContent='0';setTimeout(()=>{const h=setInterval(()=>{k++;b.textContent=k;if(k>=n)clearInterval(h)},120)},600)}}
+/* caddie sur le parcours */
+{const road=$('#road'),L=road.getTotalLength();for(const g of document.querySelectorAll('#track .st')){const pt=road.getPointAtLength(+g.dataset.f*L);g.setAttribute('transform',`translate(${(pt.x-g.dataset.x).toFixed(1)} ${(pt.y-g.dataset.y).toFixed(1)})`)}}
+if(!RM){const road=$('#road'),tc=$('#tcart');let L=0,t0=performance.now();const mv=t=>{if(!L)L=road.getTotalLength();const k=((t-t0)/9000)%1,pt=road.getPointAtLength(k*L);tc.setAttribute('transform',`translate(${pt.x.toFixed(1)} ${(pt.y-14).toFixed(1)})`);requestAnimationFrame(mv)};requestAnimationFrame(mv)}else{$('#tcart').setAttribute('transform','translate(60 81)')}
+/* guirlande */
+{let h='';const C=['#f3d58a','#d4503f','#9fd3ff','#ffffff'];for(let i=0;i<11;i++){const x=i*21,y=10+Math.sin(i/2*Math.PI)*0+((i%5===0)?0:(i%5===1||i%5===4?7:11));h+=`<circle class="bulb" cx="${x}" cy="${y}" r="3.2" fill="${C[i%4]}" style="animation-delay:${(i%4)*.3}s"/>`}$('#bulbs').innerHTML=h}
+/* parallaxe */
+if(!RM){const sc=$('#scene');sc.addEventListener('pointermove',e=>{const r=sc.getBoundingClientRect(),dx=(e.clientX-r.left)/r.width-.5,dy=(e.clientY-r.top)/r.height-.5;for(const g of sc.querySelectorAll('.par')){const d=+g.dataset.d;g.style.transform=`translate(${(-dx*d*2).toFixed(1)}px,${(-dy*d).toFixed(1)}px)`}});sc.addEventListener('pointerleave',()=>{for(const g of sc.querySelectorAll('.par'))g.style.transform=''})}
+/* mascotte */
+const TIPS={'accueil-scenario':'Salut, moi c\'est Caddie ! Choisis ton groupe pour voir ta rotation.','ouverture':'Regarde le film, puis réponds aux 6 questions : badge Analyste pub à la clé !','pole-reserve':'Additionne rayon + réserve. Un article abîmé n\'est pas vendable !','pole-vitrine':'Une affiche périmée trompe le client. Et n\'oublie pas le prix au kilo !','pole-accueil':'Sourire, écouter, reformuler. Lance le chrono !','bilan':'Copie tes réponses et dépose-les sur le Digipad de la classe !','ressources':'Les fiches mémo t\'aident pendant toutes les missions.','coin-prof':'Ici, c\'est le coin du professeur.'};
+let masOn=true;try{masOn=localStorage.getItem('loup-caddie')!=='off'}catch(e){}
+const say=(t,keep)=>{const b=$('#bub');if(!masOn)return;b.textContent=t;b.classList.remove('hide');b.style.animation='none';void b.offsetWidth;b.style.animation='';clearTimeout(say.h);if(!keep)say.h=setTimeout(()=>b.classList.add('hide'),7000)};
+const jump=()=>{const m=$('#mas');m.classList.remove('jump');void m.offsetWidth;m.classList.add('jump')};
+$('#masb').onclick=()=>{masOn=!masOn;try{localStorage.setItem('loup-caddie',masOn?'on':'off')}catch(e){}if(masOn){say(TIPS[location.hash.slice(1)]||TIPS['accueil-scenario']);jump()}else $('#bub').classList.add('hide')};
+/* confettis */
+const fx=$('#fx'),cx=fx.getContext('2d');
+const boom=()=>{if(RM)return;fx.width=innerWidth;fx.height=innerHeight;const C=['#e6a92e','#d4503f','#4f7488','#1d4a40','#f3d58a'];const P=Array.from({length:110},()=>({x:innerWidth/2,y:innerHeight*.45,vx:(Math.random()-.5)*14,vy:-Math.random()*13-4,s:5+Math.random()*6,c:C[Math.random()*5|0],a:Math.random()*6}));let t=0;
+ const step=()=>{cx.clearRect(0,0,fx.width,fx.height);for(const p of P){p.vy+=.35;p.x+=p.vx;p.y+=p.vy;p.a+=.2;cx.save();cx.translate(p.x,p.y);cx.rotate(p.a);cx.fillStyle=p.c;cx.fillRect(-p.s/2,-p.s/4,p.s,p.s/2);cx.restore()}if(++t<90)requestAnimationFrame(step);else cx.clearRect(0,0,fx.width,fx.height)};step()};
+
+/* badges */
+const ICO={o:'<path d="M8 14h28v20H8z" fill="#4f7488"/><path d="M36 20l8-5v18l-8-5z" fill="#4f7488"/><circle cx="16" cy="24" r="4" fill="#f3d58a"/>',
+ r:'<rect x="8" y="18" width="32" height="22" rx="3" fill="#bf935d"/><path d="M14 30l6 5 12-12" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/>',
+ t:'<rect x="10" y="10" width="28" height="30" rx="4" fill="#e6a92e"/><path d="M16 20h16M16 26h16M16 32h10" stroke="#fff" stroke-width="3" stroke-linecap="round"/>',
+ a:'<rect x="8" y="12" width="32" height="26" rx="4" fill="#fff" stroke="#d4503f" stroke-width="3"/><rect x="8" y="12" width="32" height="8" fill="#d4503f"/><text x="24" y="33" font-size="11" font-weight="700" text-anchor="middle" fill="#20332d">€/kg</text>',
+ c:'<circle cx="24" cy="24" r="17" fill="#d4503f"/><circle cx="18" cy="21" r="2.5" fill="#fff"/><circle cx="30" cy="21" r="2.5" fill="#fff"/><path d="M17 28q7 6 14 0" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/>'};
+const BD=[['bO','o','Analyste pub'],['bR','r','Inventaire juste'],['bT','t','Tri parfait'],['bA','a','Affichette conforme'],['bC','c','As de l\'accueil']];
+const drawBadges=()=>{$('#badgebar').innerHTML=BD.map(([k,i,n])=>`<span class="bdg${st[k]?' won':''}"><svg viewBox="0 0 48 48">${ICO[i]}</svg>${n}</span>`).join('');
+ $('#trophies').innerHTML=BD.map(([k,i,n])=>`<div class="tro${st[k]?' won':''}"><svg viewBox="0 0 48 48">${ICO[i]}</svg><b>${n}</b>${st[k]?'Gagné !':'À gagner'}</div>`).join('')};
+const win=k=>{if(st[k])return;st[k]=true;save();drawBadges();boom();jump();say('Badge « '+BD.find(b=>b[0]===k)[2]+' » gagné ! Bravo !')};
+const lose=k=>{if(!st[k])return;st[k]=false;save();drawBadges()};
+
+/* rotation */
+const ROT={A:['r','v','a'],B:['v','a','r'],C:['a','r','v']},NM={r:'Réserve',v:'Vitrine',a:'Accueil'};
+const drawRot=()=>{const g=$('#grp').value;let h='<div class="h"></div><div class="h">Séance 1</div><div class="h">Séance 2</div><div class="h">Séance 3</div>';
+ for(const k of ['A','B','C'])h+=`<div class="h${g===k?' me':''}">Groupe ${k}</div>`+ROT[k].map((p,j)=>`<div class="${p}${g===k?' me':''} fl" style="animation-delay:${(['A','B','C'].indexOf(k)*3+j)*.07}s">${NM[p]}</div>`).join('');
+ $('#rot').innerHTML=h};
+
+/* grille pub */
+const GQ=[['g1','Qui sont les personnages ? Que vit le loup au début ?'],['g2','Quelle émotion la pub veut-elle provoquer ? Comment (musique, images) ?'],['g3','À quel moment voit-on le nom de l\'enseigne ? Pourquoi si tard ?'],['g4','Quel est le message ou le slogan final ?'],['g5','Quels produits vendus en magasin sont nés de cette pub ?'],['g6','À ton avis, quel est l\'objectif commercial de l\'enseigne ?']];
+$('#grille').innerHTML=GQ.map(([id,q],i)=>`<div class="rise" style="animation-delay:${i*.06}s"><label for="${id}">${q}</label><textarea id="${id}"></textarea></div>`).join('');
+
+/* inventaire */
+const FIC={"lap": "Rayon : 3 en bon état. Réserve : carton ouvert de 5, dont 1 déchirée.", "her": "Rayon : 2. Réserve : 2, en bon état.", "ecu": "Rayon : 1. Réserve : 3, en bon état.", "mou": "Rayon : aucune. Réserve : 1, tachée.", "pc": "Présentoir près des caisses : 14. Réserve : 6.", "alb": "Rayon : 31 albums, dont 3 pliés.", "sac": "Rayon : 28, en bon état."};
+const ART=[
+ {id:'lap',n:'Peluche lapin',p:15.90,t:9,f:FIC.lap,h:1525726374},
+ {id:'her',n:'Peluche hérisson',p:15.90,t:4,f:FIC.her,h:38369254},
+ {id:'ecu',n:'Peluche écureuil',p:15.90,t:6,f:FIC.ecu,h:1923303726},
+ {id:'mou',n:'Peluche mouton',p:15.90,t:2,f:FIC.mou,h:1068181161},
+ {id:'pc',n:'Porte-clés loup et ses amis',p:9.90,t:25,f:FIC.pc,h:2414426976},
+ {id:'alb',n:'Album collector',p:2.50,t:35,f:FIC.alb,h:218045315},
+ {id:'sac',n:'Sac réutilisable du loup',p:2.00,t:30,f:FIC.sac,h:1488618010}];
+$('#fiches').innerHTML=ART.map((a,i)=>`<div style="--r:${(i%2?1:-1)*(0.6+i%3*.4)}deg"><strong>${a.n}</strong><br>${a.f}</div>`).join('');
+$('#inv tbody').innerHTML=ART.map(a=>`<tr><td>${a.n}</td><td>${eur(a.p)}</td><td class="n">${a.t}</td><td><input id="v-${a.id}" type="number" inputmode="numeric" min="0" aria-label="Vendables ${a.n}"></td><td><input id="a-${a.id}" type="number" inputmode="numeric" min="0" aria-label="Abîmés ${a.n}"></td><td class="n" id="c-${a.id}"></td><td class="n" id="i-${a.id}"></td></tr>`).join('');
+const cur={tc:0,ti:0,tm:0};
+const count=(id,to,fmt)=>{const from=cur[id];cur[id]=to;if(RM||from===to){$('#'+id).textContent=fmt(to);return}const t0=performance.now();const f=t=>{const k=Math.min((t-t0)/450,1),e=1-(1-k)**3;$('#'+id).textContent=fmt(from+(to-from)*e);if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)};
+const calcInv=()=>{let tc=0,ti=0,tm=0;
+ for(const a of ART){const v=$('#v-'+a.id).value,b=$('#a-'+a.id).value;
+  if(v===''&&b===''){$('#c-'+a.id).textContent='';$('#i-'+a.id).textContent='';continue}
+  const nv=+v||0,nb=+b||0,inc=a.t-nv-nb;tc+=nb*a.p;ti+=Math.max(inc,0)*a.p;tm+=Math.max(inc,0);
+  $('#c-'+a.id).textContent=nb;$('#i-'+a.id).textContent=inc}
+ count('tc',tc,eur);count('ti',ti,eur);count('tm',tm,n=>Math.round(n))};
+$('#verif').onclick=()=>{let ok=0;for(const a of ART){const good=$('#v-'+a.id).value!==''&&fnv('R|'+a.id+'|'+(+$('#v-'+a.id).value)+'|'+(+$('#a-'+a.id).value))===a.h;for(const p of ['v-','a-']){const el=$('#'+p+a.id);el.style.borderColor=good?'var(--ok)':'var(--bad)';if(!good){el.classList.remove('shake');void el.offsetWidth;el.classList.add('shake')}}if(good)ok++}
+ st.sR=ok;save();if(ok===ART.length){$('#verifr').innerHTML='<span class="ok">Tous tes comptages sont justes. Badge gagné !</span>';win('bR')}else{$('#verifr').innerHTML=`<span class="ko">${ok} ligne(s) juste(s) sur ${ART.length}. Relis les fiches des lignes en rouge.</span>`;lose('bR')}};
+const CA=['Vol par un client','Vol interne','Erreur à la réception de la livraison','Erreur de passage en caisse','Erreur de comptage','Produit cassé et jeté sans être enregistré'];
+$('#causes').innerHTML=CA.map((c,i)=>`<label><input type="checkbox" id="ca${i}"> ${c}</label>`).join('');
+
+/* tri */
+const TRI=[['t1','Affiche « Joyeux Noël, idées cadeaux »',2087665757],['t2','Guirlandes et sapin décoratif',2966919644],['t3','Affiche « Tickets Louveteau du 10 au 17 décembre »',2543068507],['t4','Affichette « 1 peluche par personne »',856748242],['t5','Étiquettes prix des peluches à 15,90 €',3793000099],['t6','Présentoir des peluches',3257438548],['t7','Affiche « Précommandez le louveteau en ligne »',1340147061],['t8','Panneau « Galettes des rois »',4025065393],['t9','Affichette prix au kilo des galettes',2313398054]];
+const OP=['Retirer','Garder','Modifier','Installer'];
+$('#tri tbody').innerHTML=TRI.map(([id,n])=>`<tr><td>${n}</td><td><select id="${id}" aria-label="Décision : ${n}"><option value="">Choisir…</option>${OP.map(o=>`<option>${o}</option>`).join('')}</select></td></tr>`).join('');
+$('#vtri').onclick=()=>{let ok=0;for(const [id,,r] of TRI){const el=$('#'+id),g=fnv('T|'+id+'|'+el.value)===r;el.style.borderColor=g?'var(--ok)':'var(--bad)';if(!g){el.classList.remove('shake');void el.offsetWidth;el.classList.add('shake')}if(g)ok++}
+ st.sT=ok;save();if(ok===TRI.length){$('#vtrir').innerHTML='<span class="ok">Tri parfait. Badge gagné !</span>';win('bT')}else{$('#vtrir').innerHTML=`<span class="ko">${ok} sur ${TRI.length}. Demande-toi : l'information est-elle encore vraie aujourd'hui ?</span>`;lose('bT')}};
+const EM=['L\'ancien espace Noël, en entrée de magasin','Uniquement le rayon boulangerie habituel','Une tête de gondole près des caisses','En réserve, en attendant que les clients les demandent'];
+$('#empl').innerHTML=EM.map((e,i)=>`<label><input type="radio" name="empl" id="em${i}"> ${e}</label>`).join('');
+
+/* affichette */
+const CF=['La dénomination est claire','Le prix TTC est bien lisible','Le prix au kilo est indiqué et juste','Le poids net est indiqué','Le prix sera le même en caisse','Aucune information n\'est périmée'];
+$('#conf').innerHTML=CF.map((c,i)=>`<label><input type="checkbox" id="cf${i}"> ${c}</label>`).join('');
+const aff=bump=>{const n=$('#a-nom').value,g=+$('#a-poids').value,p=+$('#a-prix').value,pt=+$('#a-parts').value,m=$('#a-plus').value;
+ $('#p-nom').textContent=n||'Nom du produit';$('#p-prix').textContent=p?eur(p):'—';
+ $('#p-kg').textContent=g&&p?`${g} g · soit ${eur(p/(g/1000))}/kg`:'Poids et prix à compléter';
+ $('#p-m').textContent=[pt?pt+' parts':'',m].filter(Boolean).join(' · ');
+ if(bump&&!RM){const e=$('#prev');e.classList.remove('bump');void e.offsetWidth;e.classList.add('bump')}};
+const chkAff=()=>{const all=CF.every((_,i)=>$('#cf'+i).checked)&&+$('#a-poids').value>0&&+$('#a-prix').value>0&&$('#a-nom').value.trim();all?win('bA'):lose('bA')};
+
+/* clients */
+const CL=[
+ {t:'Un cadeau en double',c:'Tu es Mme Durand. On t\'a offert deux peluches hérisson à Noël. Tu as le ticket (achat du 15 décembre) et l\'étiquette est encore là. Tu veux l\'échanger contre la peluche lapin. Tu es aimable mais tu insistes un peu.',e:'Une cliente arrive à l\'accueil avec une peluche et un ticket. Accueille-la, trouve sa demande et propose une solution. Tu peux consulter l\'onglet Ressources.',r:'Pas d\'obligation légale d\'échanger un produit sans défaut : c\'est la politique du magasin qui décide (ticket, délai). Vérifier le stock de lapins (il en reste 7 vendables d\'après le Pôle Réserve). Si l\'échange n\'est pas possible, rester poli et proposer une alternative ou appeler le responsable.'},
+ {t:'La précommande qui n\'arrive pas',c:'Tu es M. Benali. Le 6 décembre, tu as précommandé la peluche du louveteau sur internet pour ta fille. Tu ne l\'as pas reçue pour Noël et tu es inquiet. Tu demandes si le magasin peut te la donner tout de suite.',e:'Un client parle d\'une commande faite sur internet. Écoute, reformule et explique-lui ce qu\'il peut faire.',r:'Livraison annoncée entre le 15 mars et le 15 avril 2027, à domicile. Le magasin ne peut pas la remettre. Orienter vers le service client du site. Un achat à distance donne en général 14 jours de rétractation à compter de la réception. Rester rassurant et précis.'},
+ {t:'La fausse peluche',c:'Tu as 17 ans. Tu as payé 35 € une « peluche du grand loup » sur un site vu sur les réseaux sociaux. Rien n\'est arrivé et le site ne répond plus. Tu veux que le magasin te rembourse.',e:'Un jeune client est en colère à cause d\'un achat sur internet. Garde ton calme, comprends ce qui s\'est passé et conseille-le.',r:'La peluche du grand loup n\'est pas encore commercialisée : c\'était un faux site, sans lien avec le magasin, qui ne peut pas rembourser. Montrer de l\'empathie, conseiller de prévenir sa banque, garder les preuves, se faire aider sur cybermalveillance.gouv.fr. Ne rien promettre.'},
+ {t:'« Vous auriez dû en commander plus ! »',c:'Tu es un client pressé et agacé. Tu cherches la peluche mouton pour ta petite-fille. Il n\'y en a plus en rayon. Tu dis que c\'est scandaleux et que le magasin aurait dû en commander plus.',e:'Un client mécontent arrive du rayon des peluches. Traite sa réclamation.',r:'Quantités limitées et pas de réassort annoncés par l\'enseigne. D\'après le Pôle Réserve, il ne reste qu\'un mouton taché, donc invendable. Reformuler la déception, expliquer calmement, proposer une autre peluche, l\'album ou une galette, ou la précommande du louveteau.'},
+ {t:'Une question d\'allergie',c:'Tu es une cliente. Ton fils est allergique aux fruits à coque. Tu veux acheter une galette pour la fête de l\'école et tu demandes si elle « contient des noix ».',e:'Une cliente pose une question sur un produit alimentaire. Réponds de façon sûre et professionnelle.',r:'Ne jamais répondre de mémoire. Lire avec la cliente la liste des ingrédients et les allergènes sur l\'emballage. La frangipane contient des amandes (un fruit à coque). En cas de doute, appeler le responsable du rayon.'}];
+const OB=['Salue et sourit','Écoute sans couper','Reformule la demande','Donne une information juste','Propose une solution','Prend congé poliment'];
+const CIRC=2*Math.PI*22;
+$('#clients').innerHTML=CL.map((c,i)=>`<div class="cl rise" style="animation-delay:${i*.07}s"><h3><span class="num">${i+1}</span>${c.t}</h3>
+ <div class="who"><button class="ghost" data-who="c" data-i="${i}">Je joue le client</button><button class="ghost" data-who="e" data-i="${i}">Je joue l'équipier</button><button class="ghost" data-who="x" data-i="${i}">Cacher</button></div>
+ <div class="card" id="card${i}">Choisis ton rôle pour voir ta carte. Ne montre pas ta carte aux autres.</div>
+ <div class="timer"><svg viewBox="0 0 54 54" aria-hidden="true"><circle cx="27" cy="27" r="22" fill="none" stroke="var(--line)" stroke-width="6"/><circle class="tc" id="tc${i}" cx="27" cy="27" r="22" stroke-dasharray="${CIRC.toFixed(1)}" stroke-dashoffset="0"/></svg><span class="tt" id="tt${i}">3:00</span><button data-t="${i}">Lancer le chrono</button></div>
+ <p style="margin:12px 0 4px"><strong>Grille de l'observateur</strong></p><div class="obs">${OB.map((o,j)=>`<label><input type="checkbox" id="o${i}-${j}"> ${o}</label>`).join('')}</div>
+ <label for="oc${i}">Conseil de l'observateur</label><textarea id="oc${i}" style="min-height:60px"></textarea>
+ <details><summary>Repères (à ouvrir après le jeu de rôle)</summary><p>${c.r}</p></details>
+ <label class="played"><input type="checkbox" id="js${i}"> Situation jouée</label></div>`).join('');
+const TM={};
+$('#clients').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+ if(b.dataset.who){const i=+b.dataset.i,w=b.dataset.who,card=$('#card'+i);
+  for(const x of b.parentNode.children)x.classList.toggle('on',x===b&&w!=='x');
+  card.innerHTML=w==='c'?`<strong>Carte client</strong><br>${CL[i].c}`:w==='e'?`<strong>Carte équipier</strong><br>${CL[i].e}`:'Carte cachée.';
+  card.classList.remove('show');void card.offsetWidth;card.classList.add('show')}
+ if(b.dataset.t!==undefined){const i=+b.dataset.t;
+  if(TM[i]){clearInterval(TM[i].h);delete TM[i];b.textContent='Relancer le chrono';return}
+  let s=180;b.textContent='Arrêter';const tick=()=>{$('#tt'+i).textContent=Math.floor(s/60)+':'+String(s%60).padStart(2,'0');$('#tc'+i).style.strokeDashoffset=(CIRC*(1-s/180)).toFixed(1);const tw=b.closest('.timer');tw.classList.toggle('hurry',s<=10&&s>0);if(s<=0){clearInterval(TM[i].h);delete TM[i];b.textContent='Relancer le chrono';$('#tt'+i).textContent='Fini !';tw.classList.remove('hurry');tw.classList.add('end');setTimeout(()=>tw.classList.remove('end'),1100);say('Temps écoulé ! L\'observateur donne son conseil.')}else tw.classList.remove('end');s--};
+  TM[i]={h:setInterval(tick,1000)};tick()}});
+
+/* bilan */
+const AU=[['B2.2 Mettre en valeur','d3','Réinvestissement'],['B2.4 Signalétique','d3','Réinvestissement'],['B2.5 Démarque et opérations d\'inventaire','d2','Entraînement'],['B3.2 Prendre contact','d2','Entraînement'],['B3.3 Parcours omnicanal','d2','Entraînement'],['B3.4 Finaliser la prise en charge','d1','Première approche']];
+$('#auto tbody').innerHTML=AU.map(([c,d,n],i)=>`<tr><td>${c}</td><td><span class="dot ${d}"></span>${n}</td><td><select id="au${i}" aria-label="Mon niveau ${c}"><option value="">Choisir…</option><option>Je ne sais pas encore faire</option><option>Je sais faire avec de l'aide</option><option>Je sais faire seul(e)</option></select></td></tr>`).join('');
+
+
+/* codes élèves */
+const fnv=t=>{let h=0x811c9dc5;for(let i=0;i<t.length;i++){h^=t.charCodeAt(i);h=Math.imul(h,16777619)>>>0}return h};
+const SALT='arrosoir-sgf-2027';const ALPH='ABCDEFGHJKMNPQRSTUVWXYZ23456789';
+const norm=n=>n.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z]/g,'');
+const mk=(L,name,sc)=>{let h=fnv(SALT+'|'+norm(name)+'|'+L+'|'+sc),c=L;for(let k=0;k<3;k++){c+=ALPH[h%31];h=Math.floor(h/31)}return c};
+const RANGE={O:6,R:7,V:19,A:5};
+const score=L=>{if(L==='O')return GQ.filter(([id])=>$('#'+id).value.trim()).length;
+ if(L==='R')return st.sR===undefined?null:st.sR;
+ if(L==='V')return st.sT===undefined?null:st.sT*2+(st.bA?1:0);
+ if(L==='A')return CL.filter((_,i)=>$('#js'+i).checked).length};
+document.addEventListener('click',e=>{const b=e.target.closest('.getcode');if(!b)return;const L=b.dataset.l,box=$('#code-'+L),name=$('#prenom').value;
+ if(!norm(name)){box.innerHTML='<span class="err">Écris d\'abord ton prénom dans l\'onglet « Le scénario ».</span>';return}
+ const sc=score(L);if(sc===null){box.innerHTML='<span class="err">'+(L==='R'?'Clique d\'abord sur « Vérifier mes comptages ».':'Clique d\'abord sur « Vérifier mon tri ».')+'</span>';return}
+ const c=mk(L,name,sc);st['code'+L]=c;save();
+ box.innerHTML=[...c].map((ch,i)=>`<span class="c" style="animation-delay:${i*.12}s">${ch}</span>`).join('')+'<small>Remets ce code à ton professeur et dépose-le sur le <a href="https://digipad.app/p/1769707/a311b203cb5e9" target="_blank" rel="noopener">Digipad de la classe</a>. Si tu améliores ton travail, redemande un code.</small>';
+ if(!RM)boom();jump();say('Ton code est '+c+'. Note-le bien !')});
+/* espace enseignant */
+const b64=t=>Uint8Array.from(atob(t),c=>c.charCodeAt(0));
+const unlock=async code=>{const B=JSON.parse($('#pblob').textContent);const k0=await crypto.subtle.importKey('raw',new TextEncoder().encode(code),'PBKDF2',false,['deriveKey']);
+ const key=await crypto.subtle.deriveKey({name:'PBKDF2',salt:b64(B.s),iterations:200000,hash:'SHA-256'},k0,{name:'AES-GCM',length:256},false,['decrypt']);
+ const pt=await crypto.subtle.decrypt({name:'AES-GCM',iv:b64(B.i)},key,b64(B.c));return new TextDecoder().decode(pt)};
+const openProf=async(code,quiet)=>{try{const html=await unlock(code);$('#profbox').innerHTML=html;try{sessionStorage.setItem('loup-prof',code)}catch(e){}
+  $('#vp-b').onclick=()=>{const n=$('#vp-n').value,c=$('#vp-c').value.toUpperCase().replace(/[^A-Z0-9]/g,''),r=$('#vp-r');const L=c[0];
+   if(!norm(n)||c.length!==4||!RANGE[L]&&RANGE[L]!==0){r.innerHTML='<span class="ko">Prénom ou code incomplet.</span>';return}
+   let f=null;for(let k=0;k<=RANGE[L];k++)if(mk(L,n,k)===c){f=k;break}
+   if(f===null){r.innerHTML='<span class="ko">Code non reconnu pour ce prénom.</span>';return}
+   const M={O:`Ouverture : ${f}/6 questions remplies`,R:`Pôle Réserve : ${f}/7 lignes justes`,V:`Pôle Vitrine : tri ${f>>1}/9 justes, affichette ${f&1?'conforme':'non validée'}`,A:`Pôle Accueil : ${f}/5 situations jouées`};
+   r.innerHTML='<span class="ok">'+M[L]+'</span>'}}
+ catch(e){if(!quiet){$('#pmsg').innerHTML='<span class="ko">Code incorrect.</span>';const i=$('#pcode');i.classList.remove('shake');void i.offsetWidth;i.classList.add('shake')}}};
+$('#punlock').onclick=()=>openProf($('#pcode').value.trim().toUpperCase().replace(/\s+/g,''));
+$('#pcode').addEventListener('keydown',e=>{if(e.key==='Enter')$('#punlock').click()});
+try{const c=sessionStorage.getItem('loup-prof');if(c)openProf(c,true)}catch(e){}
+/* navigation + progression */
+const VIEWS=[['accueil-scenario','Le scénario',''],['ouverture','Ouverture',''],['pole-reserve','Pôle Réserve','var(--slate)'],['pole-vitrine','Pôle Vitrine','var(--gold)'],['pole-accueil','Pôle Accueil','var(--coral)'],['bilan','Bilan',''],['ressources','Ressources',''],['coin-prof','Coin prof','']];
+const RC=2*Math.PI*8;
+const PROG=['ouverture','pole-reserve','pole-vitrine','pole-accueil','bilan'];
+$('#tabs').innerHTML=VIEWS.filter(v=>v[0]!=='coin-prof').map(([id,n])=>`<a href="#${id}">${PROG.includes(id)?`<svg class="ring" viewBox="0 0 22 22" aria-hidden="true"><circle class="bgc" cx="11" cy="11" r="8"/><circle class="fg" id="rg-${id}" cx="11" cy="11" r="8" stroke-dasharray="${RC.toFixed(1)}" stroke-dashoffset="${RC.toFixed(1)}" transform="rotate(-90 11 11)"/></svg>`:''}${n}</a>`).join('');
+const prog=id=>{if(id==='pole-accueil'){return CL.filter((_,i)=>$('#js'+i).checked).length/CL.length}
+ const els=[...document.querySelectorAll(`#v-${id} textarea,#v-${id} select,#v-${id} input[type=number]`)].filter(e=>!e.id.startsWith('a-'));
+ let n=els.length,f=els.filter(e=>e.value!=='').length;if(id==='pole-vitrine'){n+=2;if(document.querySelector('input[name=empl]:checked'))f++;if(CF.every((_,i)=>$('#cf'+i).checked))f++}
+ return n?f/n:0};
+const drawProg=()=>{for(const id of PROG){const p=prog(id);$('#rg-'+id).style.strokeDashoffset=(RC*(1-p)).toFixed(1);$('#rg-'+id).closest('svg').classList.toggle('done',p>=1);const b=$('#pb-'+id);if(b)b.style.width=(p*100).toFixed(0)+'%'}
+ GQ.every(([id])=>$('#'+id).value.trim())?win('bO'):lose('bO');
+ CL.every((_,i)=>$('#js'+i).checked)?win('bC'):lose('bC')};
+
+/* persistance */
+const fields=()=>[...document.querySelectorAll('section input,section select,section textarea')].filter(e=>!/^(pcode|vp-)/.test(e.id));
+for(const el of fields()){if(!el.id)continue;const v=st[el.id];if(v!==undefined){if(el.type==='checkbox'||el.type==='radio')el.checked=v;else el.value=v}}
+document.addEventListener('input',e=>{const el=e.target;if(!el.id||/^(pcode|vp-)/.test(el.id))return;st[el.id]=(el.type==='checkbox'||el.type==='radio')?el.checked:el.value;
+ if(el.type==='radio')for(const r of document.querySelectorAll(`input[name="${el.name}"]`))st[r.id]=r.checked;
+ save();if(!RM&&(el.id.startsWith('v-')||el.id.startsWith('a-'))){const tr=el.closest('tr');if(tr){tr.classList.remove('flash');void tr.offsetWidth;tr.classList.add('flash')}}if(el.id==='grp')drawRot();if(el.id.startsWith('v-')||el.id.startsWith('a-'))calcInv();if(el.id.startsWith('a-'))aff(true);if(el.id.startsWith('a-')||el.id.startsWith('cf'))chkAff();drawProg()});
+drawRot();calcInv();aff(false);
+/* état initial des badges sans confettis */
+st.bO=GQ.every(([id])=>$('#'+id).value.trim());st.bC=CL.every((_,i)=>$('#js'+i).checked);
+st.bA=!!(CF.every((_,i)=>$('#cf'+i).checked)&&+$('#a-poids').value>0&&+$('#a-prix').value>0);
+drawBadges();drawProg();
+for(const L of ['O','R','V','A'])if(st['code'+L])$('#code-'+L).innerHTML=[...st['code'+L]].map(ch=>`<span class="c">${ch}</span>`).join('')+'<small>Ton dernier code. Redemande-le si tu as amélioré ton travail.</small>';
+
+$('#copy').onclick=async()=>{const out=[];for(const el of fields()){if(!el.id)continue;let lab=el.getAttribute('aria-label')||document.querySelector(`label[for="${el.id}"]`)?.textContent||el.closest('label')?.textContent.trim()||el.id;
+ if(el.type==='checkbox'||el.type==='radio'){if(el.checked)out.push('☑ '+lab)}else if(el.value)out.push(lab+' : '+el.value)}
+ out.push('','Codes : '+['O','R','V','A'].map(L=>st['code'+L]||'-').join(' '));out.push('Badges : '+(BD.filter(([k])=>st[k]).map(b=>b[2]).join(', ')||'aucun'));
+ try{await navigator.clipboard.writeText('Après la Loup-mania – mes réponses (prénom : '+($('#prenom').value||'-')+')\n\n'+out.join('\n'));$('#copyr').textContent='Copié.'}catch(e){$('#copyr').textContent='Copie refusée par le navigateur.'}};
+let armed=false;$('#raz').onclick=()=>{if(!armed){armed=true;$('#copyr').textContent='Clique encore pour confirmer.';setTimeout(()=>armed=false,4000);return}
+ st={};save();for(const el of fields()){if(el.type==='checkbox'||el.type==='radio')el.checked=false;else if(!el.id.startsWith('a-'))el.value=''}calcInv();drawRot();drawBadges();drawProg();$('#copyr').textContent='Réponses effacées.';armed=false};
+
+const IDS=VIEWS.map(v=>v[0]);
+const route=()=>{const h=location.hash.slice(1);const v=IDS.includes(h)?h:'accueil-scenario';
+ for(const x of IDS){const s=document.getElementById('v-'+x),on=x===v;s.classList.toggle('on',on);if(on&&!RM)for(const r of s.querySelectorAll('.rise')){r.style.animation='none';void r.offsetWidth;r.style.animation=''}}
+ for(const a of document.querySelectorAll('#tabs a')){const on=a.getAttribute('href')==='#'+v;on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');if(on){const sc=$('#tabs');sc.scrollLeft=a.offsetLeft-16}}};
+if(!RM)for(const c of document.querySelectorAll('.pole')){c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`perspective(700px) rotateY(${(x*8).toFixed(1)}deg) rotateX(${(-y*8).toFixed(1)}deg) translateY(-4px)`});c.addEventListener('pointerleave',()=>c.style.transform='')}
+setTimeout(()=>say(TIPS[location.hash.slice(1)]||TIPS['accueil-scenario']),1600);
+addEventListener('hashchange',()=>{route();say(TIPS[location.hash.slice(1)]||TIPS['accueil-scenario']);document.querySelector('nav').scrollIntoView({block:'start',behavior:RM?'auto':'smooth'})});route();
+}
+</script>
+</body>
+</html>
